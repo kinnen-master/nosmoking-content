@@ -1,6 +1,531 @@
 {
-  "updatedAt": "2026-08-26T20:41:35Z",
+  "updatedAt": "2026-09-29T05:38:34Z",
   "articles": [
+    {
+      "id": "n1fc9b7d16b25",
+      "title": "健康になるというより、体に邪魔をしなくなること",
+      "summary": "健康になるというより、体が黙って続けている仕事を邪魔しないこと。",
+      "category": "健康",
+      "emoji": "🌿",
+      "imageURL": null,
+      "body": "禁煙という言葉には、少し立派すぎる響きがある。\n\n健康になる。自分を変える。強い意志でやめる。そういう言葉が周りに集まってくる。けれど、実際にたばこをやめようとしている人にとって、その立派さは少し重い。\n\n禁煙は、もっと地味なものかもしれない。\n\n健康になるというより、体に邪魔をしなくなること。\n\n人の体は、こちらが思っている以上に黙って働いている。肺は空気を入れ替え、心臓は血を送り、血管は酸素を運び、免疫は異物に反応する。こちらが褒めなくても、体は毎日やることをやっている。\n\n喫煙は、その仕事に煙を持ち込む。\n\nWHOは、たばこ使用が心血管疾患、呼吸器疾患、20種類以上のがんなど多くの健康問題のリスク因子だと説明している。CDCも、禁煙によって心血管疾患、呼吸器疾患、がんなどのリスク低下につながると示している。\n\nこうした医学的な説明は重要だ。\n\nただ、数字や病名だけでは、禁煙の実感に届かない日もある。今日一本吸わなかったことが、何に効いたのかは分からない。体の中を覗けるわけではない。何かが修復されているとしても、音はしない。\n\nだから、禁煙を「健康になる努力」と考えると、成果が見えずに苦しくなる。\n\nでも、「邪魔をしない時間」と考えると、少し違って見える。\n\n今日吸わなかったなら、その時間だけ肺に煙を入れていない。血液に一酸化炭素を増やしていない。心臓に余計な条件を足していない。喉や口や服に、煙の匂いを重ねていない。\n\n体が劇的に変わらなくても、その邪魔をしなかった時間は確かに存在する。\n\nこの考え方は、禁煙を少し静かなものにする。\n\n大きな宣言をしなくてもいい。誰かに褒められなくてもいい。今日一日吸わなかったなら、その一日は体の側に立っている。\n\nたばこをやめると、すべてがきれいに解決するわけではない。仕事のストレスは残る。人間関係も残る。眠れない夜もある。けれど、そこに煙を足さないことはできる。\n\n健康とは、何かを足すことばかりではない。\n\n余計なものを入れないこと。\n\n体が黙って続けている仕事を、邪魔しないこと。\n\n禁煙は、その小さな協力から始まる。\n\n参考にした海外リファレンス：WHO “Tobacco and nicotine”、CDC “Benefits of Quitting Smoking”",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "tags": [
+        "仕事",
+        "健康",
+        "タバコ",
+        "禁煙",
+        "煙草",
+        "禁煙外来",
+        "減煙"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Less about becoming healthy, more about not getting in the body's way",
+          "summary": "Less about becoming healthy, more about not getting in the way of the work your body quietly does every day.",
+          "body": "The word \"quitting\" carries a slightly grand ring.\n\nBecome healthy. Change yourself. Stop through sheer will. Those words gather around it. But for someone actually trying to stop, the grandness is a bit heavy.\n\nQuitting may be a plainer thing than that.\n\nLess about becoming healthy, more about not getting in your body's way.\n\nA body works silently, more than we give it credit for. The lungs exchange air, the heart sends blood, the vessels carry oxygen, the immune system reacts to what doesn't belong. Whether or not you praise it, your body does its job every day.\n\nSmoking brings smoke into that workplace.\n\nThe WHO explains that tobacco use is a risk factor for cardiovascular disease, respiratory disease, more than twenty kinds of cancer and many other health problems. The CDC likewise shows that quitting leads to lower risk of cardiovascular disease, respiratory disease and cancer.\n\nThose medical explanations matter.\n\nBut numbers and disease names don't always reach the lived experience of quitting. What today's skipped cigarette achieved isn't visible. You can't look inside your body. If something is being repaired, it makes no sound.\n\nSo if you treat quitting as \"an effort to become healthy,\" the absence of visible results starts to hurt.\n\nTreat it instead as \"time spent not getting in the way,\" and it looks different.\n\nIf you didn't smoke today, then for that long you didn't put smoke into your lungs. You didn't add carbon monoxide to your blood. You didn't give your heart worse conditions. You didn't layer the smell onto your throat, your mouth, your clothes.\n\nEven if the body doesn't visibly change, that stretch of not interfering definitely existed.\n\nThis way of thinking makes quitting a quieter thing.\n\nNo grand declaration required. No praise required. If you didn't smoke for a day, that day stood on your body's side.\n\nStopping doesn't resolve everything neatly. Work stress remains. So do relationships. So do sleepless nights. But you can decline to add smoke to them.\n\nHealth isn't only about adding things.\n\nIt's about not putting extra things in.\n\nNot getting in the way of the work your body quietly continues.\n\nQuitting begins with that small act of cooperation.\n\nOverseas references: WHO \"Tobacco and nicotine\", CDC \"Benefits of Quitting Smoking\"."
+        },
+        "es": {
+          "title": "Más que volverse sano, dejar de estorbar al cuerpo",
+          "summary": "Más que volverse sano, no estorbar el trabajo que tu cuerpo hace en silencio cada día.",
+          "body": "La palabra \"dejar de fumar\" suena algo solemne.\n\nVolverse sano. Cambiar. Dejarlo con fuerza de voluntad. Esas palabras se le acumulan alrededor. Pero para quien de verdad está intentando dejarlo, esa solemnidad pesa un poco.\n\nQuizá dejarlo sea algo más discreto.\n\nMás que volverse sano, no estorbar al cuerpo.\n\nEl cuerpo trabaja en silencio más de lo que creemos. Los pulmones renuevan el aire, el corazón envía sangre, los vasos transportan oxígeno, el sistema inmunitario reacciona a lo ajeno. Aunque no lo elogies, tu cuerpo hace su trabajo cada día.\n\nFumar mete humo en ese lugar de trabajo.\n\nLa OMS explica que el consumo de tabaco es factor de riesgo de enfermedad cardiovascular, enfermedad respiratoria, más de veinte tipos de cáncer y muchos otros problemas. Los CDC muestran igualmente que dejarlo reduce el riesgo de enfermedad cardiovascular, respiratoria y cáncer.\n\nEsas explicaciones médicas importan.\n\nPero los números y los nombres de enfermedades no siempre alcanzan la experiencia real de dejarlo. No se ve para qué sirvió el cigarrillo que hoy no fumaste. No puedes mirar dentro de tu cuerpo. Si algo se está reparando, no hace ruido.\n\nPor eso, si piensas en dejarlo como \"un esfuerzo por estar sano\", la falta de resultados visibles acaba doliendo.\n\nSi lo piensas como \"tiempo sin estorbar\", se ve distinto.\n\nSi hoy no fumaste, durante ese tiempo no metiste humo en los pulmones. No añadiste monóxido de carbono a la sangre. No le pusiste al corazón peores condiciones. No superpusiste el olor en tu garganta, tu boca y tu ropa.\n\nAunque el cuerpo no cambie de forma espectacular, ese rato sin estorbar existió de verdad.\n\nEsta manera de verlo vuelve el dejarlo algo más silencioso.\n\nNo hace falta una gran declaración. No hace falta que nadie te aplauda. Si hoy no fumaste, ese día estuvo del lado de tu cuerpo.\n\nDejar el tabaco no resuelve todo con limpieza. El estrés del trabajo sigue. Las relaciones siguen. Las noches sin dormir también. Pero puedes no añadirles humo.\n\nLa salud no consiste solo en sumar cosas.\n\nTambién en no meter lo que sobra.\n\nEn no estorbar el trabajo que tu cuerpo continúa en silencio.\n\nDejar de fumar empieza con esa pequeña cooperación.\n\nReferencias internacionales: OMS \"Tobacco and nicotine\", CDC \"Benefits of Quitting Smoking\"."
+        },
+        "ko": {
+          "title": "건강해진다기보다, 몸에 방해를 하지 않게 되는 것",
+          "summary": "건강해진다기보다, 몸이 말없이 이어가는 일을 방해하지 않는 것.",
+          "body": "금연이라는 말에는 조금 거창한 울림이 있다.\n\n건강해진다. 자신을 바꾼다. 강한 의지로 끊는다. 그런 말들이 주위에 모여든다. 하지만 실제로 담배를 끊으려는 사람에게 그 거창함은 조금 무겁다.\n\n금연은 좀 더 수수한 것일지도 모른다.\n\n건강해진다기보다, 몸에 방해를 하지 않게 되는 것.\n\n사람의 몸은 생각보다 훨씬 말없이 일하고 있다. 폐는 공기를 바꾸고, 심장은 피를 보내고, 혈관은 산소를 나르고, 면역은 이물질에 반응한다. 이쪽이 칭찬하지 않아도 몸은 매일 할 일을 하고 있다.\n\n흡연은 그 일터에 연기를 들인다.\n\nWHO는 담배 사용이 심혈관 질환, 호흡기 질환, 20종이 넘는 암 등 많은 건강 문제의 위험 요인이라고 설명한다. CDC도 금연이 심혈관 질환, 호흡기 질환, 암 등의 위험 감소로 이어진다고 밝힌다.\n\n이런 의학적 설명은 중요하다.\n\n다만 숫자나 병명만으로는 금연의 실감에 닿지 않는 날도 있다. 오늘 한 대 피우지 않은 것이 무엇에 효과가 있었는지는 알 수 없다. 몸속을 들여다볼 수 있는 것도 아니다. 무언가가 복구되고 있다 해도 소리는 나지 않는다.\n\n그래서 금연을 \"건강해지기 위한 노력\"이라고 생각하면, 성과가 보이지 않아 괴로워진다.\n\n하지만 \"방해하지 않는 시간\"이라고 생각하면 조금 달리 보인다.\n\n오늘 피우지 않았다면 그 시간만큼 폐에 연기를 들이지 않았다. 혈액에 일산화탄소를 늘리지 않았다. 심장에 쓸데없는 조건을 더하지 않았다. 목과 입과 옷에 연기 냄새를 겹치지 않았다.\n\n몸이 극적으로 달라지지 않아도, 그 방해하지 않은 시간은 분명히 존재한다.\n\n이 생각은 금연을 조금 조용한 것으로 만든다.\n\n큰 선언을 하지 않아도 된다. 누군가에게 칭찬받지 않아도 된다. 오늘 하루 피우지 않았다면 그 하루는 몸의 편에 서 있다.\n\n담배를 끊는다고 모든 것이 깔끔하게 해결되지는 않는다. 일의 스트레스는 남는다. 인간관계도 남는다. 잠 못 드는 밤도 있다. 그래도 거기에 연기를 더하지 않을 수는 있다.\n\n건강이란 무언가를 더하는 것만이 아니다.\n\n쓸데없는 것을 넣지 않는 것.\n\n몸이 말없이 이어가는 일을, 방해하지 않는 것.\n\n금연은 그 작은 협력에서 시작된다.\n\n참고한 해외 자료: WHO \"Tobacco and nicotine\", CDC \"Benefits of Quitting Smoking\"."
+        }
+      }
+    },
+    {
+      "id": "n0026bc07fdf8",
+      "title": "禁煙はメンタルにも効く。ただし最初は少し揺れる",
+      "summary": "禁煙初期の揺れは失敗のサインとは限りません。悪化ではなく、調整の始まりかもしれません。",
+      "category": "健康",
+      "emoji": "🧠",
+      "imageURL": null,
+      "body": "夜の十一時を過ぎると、部屋が少し広く感じる。\n\n仕事は終わっている。風呂にも入った。スマホを見ても、もう大した通知は来ない。あとは寝るだけなのに、落ち着かない。何かを忘れているような気がして、机の上を見る。灰皿はない。ライターもない。昨日までそこにあったものが、今日はない。\n\n禁煙初日の夜は、健康になっている感じがしない。\n\nむしろ、心だけが少し裸になる。\n\n普段なら、ここで一本吸っていた。窓を少し開けて、外の暗さを見ながら、息を吐く。悩みが解決するわけではない。それでも、煙が出ていくのを見ると、何かが外へ出ていった気がした。\n\nその時間がなくなると、自分の不安がそのまま部屋に残る。\n\nだから禁煙を始めた人の中には、「やめた方がメンタルに悪いのでは」と感じる人がいる。これは無理もない。ニコチンが切れる時期には、イライラ、不安、気分の落ち込み、集中しづらさが出ることがある。NHSも、禁煙初期には不安や苛立ちが起きることがある一方で、禁煙は長期的には気分を改善し、不安やストレスを下げる可能性があると説明している。\n\nここで少しややこしいのは、たばこが本当にストレスを消していたのか、ということだ。\n\n吸った瞬間に楽になる感覚はある。だがそれは、生活そのものの不安が消えたというより、ニコチン切れによる落ち着かなさが一時的に埋まっただけかもしれない。NHSは、喫煙がストレスや緊張を和らげるように感じられても、実際には不安や気分の落ち込みを悪化させる循環を作ることがあると説明している。\n\n禁煙初期のつらさは、この循環から外れる時の揺れに近い。\n\nずっと鳴っていた換気扇を止めたあと、急に部屋の静けさが気になるようなものだ。煙がなくなると、煙でぼかしていたものが見える。疲れ、不満、孤独、眠れなさ。たばこを吸っていた時からそこにあったものが、急に禁煙のせいに見えてくる。\n\nそれでも、研究は少し違う方向を示している。\n\nCochraneのレビューでは、禁煙した人は喫煙を続けた人に比べて、不安、抑うつ、ストレスが減り、気分や心理的生活の質が改善する可能性があるとまとめられている。少なくとも、禁煙がメンタルヘルスを悪化させるという考えを支持する結果ではない。\n\nもちろん、これを「だから我慢しろ」という話にはしたくない。\n\n禁煙初期の夜に、心がざわつくのは本当だ。長く吸ってきた人ほど、たばこはただの嗜好品ではなく、一日の区切りや感情の逃げ場所になっている。そこを急に外せば、少し揺れる。\n\nけれど、その揺れは失敗のサインとは限らない。\n\nたばこで支えていたと思っていたものが、実はたばこによって何度も不安定にされていたのだとしたら。禁煙で訪れる落ち着かなさは、悪化ではなく、調整の始まりかもしれない。\n\n夜の十一時、まだ吸いたいと思う。\n\nその気持ちは、すぐには消えない。\n\nでも、吸わずに朝を迎えた日、部屋の空気は昨日より少しだけ軽い。何かを解決したわけではない。ただ、煙でごまかさずに一晩を越えた。その事実は、思っているより静かに残る。\n\n参考にした海外リファレンス：NHS “Stopping smoking for your mental health”、NHS “The truth about smoking, stress and mental health”、Cochrane “Does stopping smoking improve mental health?”。",
+      "readingMinutes": 4,
+      "isPremium": true,
+      "publishedAt": "2026-09-15T00:00:00Z",
+      "tags": [
+        "ストレス",
+        "タバコ",
+        "禁煙",
+        "iOS",
+        "煙草",
+        "禁煙外来",
+        "減煙"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Quitting is good for your mind too — though it wobbles at first",
+          "summary": "The wobble early in quitting isn't necessarily a sign of failure. It may not be deterioration but the start of an adjustment.",
+          "body": "After eleven at night, the room feels slightly larger.\n\nWork is done. You've had your bath. Nothing important is arriving on your phone. All that's left is sleep, and yet you can't settle. Something feels missing, so you look at the desk. No ashtray. No lighter. What was there yesterday isn't there today.\n\nThe first night of quitting doesn't feel like becoming healthy.\n\nIf anything, the mind is left slightly bare.\n\nNormally you'd smoke one here. Open the window a crack, look at the dark outside, breathe out. It didn't solve anything. Still, watching the smoke leave felt like something had gone out with it.\n\nTake that time away and your unease simply stays in the room.\n\nSo some people who start quitting feel that stopping is worse for their mental health. That's understandable. While nicotine is clearing, irritability, anxiety, low mood and trouble concentrating can appear. The NHS explains that although anxiety and irritation can occur early on, quitting can improve mood and lower anxiety and stress in the long run.\n\nWhat complicates this is the question of whether tobacco was really removing stress.\n\nThe relief in the moment is real. But rather than the underlying worry disappearing, it may be that the restlessness of nicotine withdrawal was briefly filled. The NHS explains that although smoking can feel as though it eases stress and tension, it can create a cycle that worsens anxiety and low mood.\n\nThe difficulty early in quitting is close to the wobble of stepping out of that cycle.\n\nIt's like an extractor fan that had been running for years finally stopping: suddenly you notice how quiet the room is. When the smoke goes, what the smoke was blurring becomes visible. Tiredness, dissatisfaction, loneliness, sleeplessness. Things that were there while you smoked start to look like the fault of quitting.\n\nThe research points somewhere slightly different.\n\nA Cochrane review concludes that people who stop smoking may see reductions in anxiety, depression and stress, and improvements in mood and psychological quality of life, compared with those who keep smoking. At the very least, it doesn't support the idea that quitting worsens mental health.\n\nNone of which should be turned into \"so put up with it.\"\n\nThe unsettled feeling on those early nights is real. The longer you smoked, the more tobacco was not merely a pleasure but a punctuation mark in the day and an escape route for feelings. Remove that suddenly and things wobble.\n\nBut the wobble isn't necessarily a sign of failure.\n\nIf what you thought tobacco was holding up was in fact being destabilised by tobacco again and again — then the restlessness that comes with quitting may not be deterioration, but the beginning of an adjustment.\n\nAt eleven at night, you still want one.\n\nThat feeling doesn't vanish immediately.\n\nBut on the day you reach morning without smoking, the air in the room is a little lighter than yesterday. Nothing was solved. You simply got through a night without blurring it with smoke. That fact stays with you, more quietly than you'd expect.\n\nOverseas references: NHS \"Stopping smoking for your mental health\", NHS \"The truth about smoking, stress and mental health\", Cochrane \"Does stopping smoking improve mental health?\"."
+        },
+        "es": {
+          "title": "Dejar de fumar también sienta bien a la mente, aunque al principio tiemble",
+          "summary": "El vaivén de los primeros días no es necesariamente señal de fracaso. Puede no ser un empeoramiento, sino el comienzo de un ajuste.",
+          "body": "Pasadas las once de la noche, la habitación parece algo más grande.\n\nEl trabajo está hecho. Ya te has duchado. En el móvil no llega nada importante. Solo queda dormir y, sin embargo, no te calmas. Sientes que olvidas algo y miras el escritorio. No hay cenicero. No hay mechero. Lo que ayer estaba ahí, hoy no está.\n\nLa primera noche sin fumar no se siente como volverse sano.\n\nMás bien, la mente queda un poco desnuda.\n\nNormalmente aquí fumarías uno. Abrir un poco la ventana, mirar la oscuridad, soltar el aire. No resolvía nada. Aun así, ver salir el humo parecía sacar algo de dentro.\n\nSi quitas ese rato, tu inquietud se queda tal cual en la habitación.\n\nPor eso algunas personas que empiezan a dejarlo sienten que están peor de la cabeza. Es comprensible. Mientras la nicotina se va, pueden aparecer irritabilidad, ansiedad, bajón y dificultad para concentrarse. El NHS explica que, aunque al principio puedan darse ansiedad e irritación, dejar de fumar puede mejorar el ánimo y reducir la ansiedad y el estrés a largo plazo.\n\nLo enredado es si el tabaco quitaba realmente el estrés.\n\nEl alivio del momento es real. Pero, más que desaparecer la inquietud de fondo, quizá solo se llenó un rato el desasosiego de la abstinencia. El NHS explica que, aunque fumar parezca aliviar la tensión, puede crear un círculo que empeora la ansiedad y el ánimo bajo.\n\nLa dureza del principio se parece al vaivén de salir de ese círculo.\n\nEs como un extractor que llevaba años encendido y por fin se apaga: de pronto notas el silencio de la habitación. Cuando se va el humo, se ve lo que el humo difuminaba. Cansancio, descontento, soledad, insomnio. Cosas que ya estaban mientras fumabas empiezan a parecer culpa de dejarlo.\n\nLa investigación apunta a otro sitio.\n\nUna revisión Cochrane concluye que quienes dejan de fumar pueden ver reducciones de ansiedad, depresión y estrés, y mejoras del ánimo y de la calidad de vida psicológica, frente a quienes siguen fumando. Como mínimo, no respalda la idea de que dejarlo empeore la salud mental.\n\nNada de esto debería convertirse en un \"aguanta y ya\".\n\nLa inquietud de esas primeras noches es real. Cuanto más tiempo has fumado, más ha sido el tabaco no un simple gusto, sino una puntuación del día y una salida para las emociones. Si eso se retira de golpe, se tambalea.\n\nPero el tambaleo no es necesariamente una señal de fracaso.\n\nSi lo que creías sostenido por el tabaco estaba, en realidad, siendo desestabilizado por él una y otra vez, entonces la inquietud que llega al dejarlo quizá no sea empeoramiento, sino el comienzo de un ajuste.\n\nA las once de la noche, todavía te apetece uno.\n\nEsa sensación no se va enseguida.\n\nPero el día que llegas a la mañana sin fumar, el aire de la habitación pesa algo menos que ayer. No resolviste nada. Simplemente pasaste una noche sin difuminarla con humo. Ese hecho se queda, más callado de lo que imaginas.\n\nReferencias internacionales: NHS \"Stopping smoking for your mental health\", NHS \"The truth about smoking, stress and mental health\", Cochrane \"Does stopping smoking improve mental health?\"."
+        },
+        "ko": {
+          "title": "금연은 마음에도 좋다. 다만 처음에는 조금 흔들린다",
+          "summary": "금연 초기의 흔들림은 실패의 신호라고만 할 수 없습니다. 악화가 아니라 조정의 시작일지도 모릅니다.",
+          "body": "밤 열한 시가 지나면 방이 조금 넓게 느껴진다.\n\n일은 끝났다. 목욕도 했다. 스마트폰을 봐도 대단한 알림은 오지 않는다. 이제 자기만 하면 되는데 진정이 되지 않는다. 뭔가를 잊은 것 같아 책상 위를 본다. 재떨이가 없다. 라이터도 없다. 어제까지 거기 있던 것이 오늘은 없다.\n\n금연 첫날 밤은 건강해지는 느낌이 들지 않는다.\n\n오히려 마음만 조금 벌거벗는다.\n\n평소라면 여기서 한 대 피웠다. 창문을 조금 열고 바깥의 어둠을 보며 숨을 내쉰다. 고민이 해결되는 것은 아니다. 그래도 연기가 나가는 것을 보면 무언가가 밖으로 빠져나간 기분이 들었다.\n\n그 시간이 없어지면 자기 불안이 그대로 방에 남는다.\n\n그래서 금연을 시작한 사람 중에는 \"끊는 편이 마음에 더 나쁜 게 아닐까\" 하고 느끼는 사람이 있다. 무리도 아니다. 니코틴이 빠지는 시기에는 짜증, 불안, 기분 저하, 집중의 어려움이 나타날 수 있다. NHS도 금연 초기에는 불안이나 짜증이 생길 수 있는 한편, 금연은 장기적으로 기분을 개선하고 불안과 스트레스를 낮출 가능성이 있다고 설명한다.\n\n여기서 조금 복잡한 것은, 담배가 정말로 스트레스를 없애고 있었는가 하는 점이다.\n\n피운 순간 편해지는 감각은 있다. 하지만 그것은 생활의 불안이 사라졌다기보다, 니코틴이 빠지며 생긴 안절부절을 일시적으로 메운 것일지도 모른다. NHS는 흡연이 스트레스나 긴장을 덜어주는 것처럼 느껴져도, 실제로는 불안과 기분 저하를 악화시키는 순환을 만들 수 있다고 설명한다.\n\n금연 초기의 괴로움은 그 순환에서 빠져나올 때의 흔들림에 가깝다.\n\n계속 돌던 환풍기를 멈춘 뒤 갑자기 방의 고요함이 신경 쓰이는 것과 비슷하다. 연기가 사라지면 연기로 흐려 놓았던 것이 보인다. 피로, 불만, 외로움, 잠 못 듦. 담배를 피우던 때부터 거기 있던 것들이 갑자기 금연 탓처럼 보인다.\n\n그래도 연구는 조금 다른 방향을 가리킨다.\n\nCochrane의 리뷰에서는 금연한 사람이 계속 피운 사람에 비해 불안, 우울, 스트레스가 줄고 기분과 심리적 삶의 질이 개선될 가능성이 있다고 정리한다. 적어도 금연이 정신 건강을 악화시킨다는 생각을 뒷받침하는 결과는 아니다.\n\n물론 이것을 \"그러니 참아라\"는 이야기로 만들고 싶지는 않다.\n\n금연 초기의 밤에 마음이 술렁이는 것은 사실이다. 오래 피워온 사람일수록 담배는 단순한 기호품이 아니라 하루의 매듭이자 감정의 도피처가 되어 있다. 그것을 갑자기 떼면 조금 흔들린다.\n\n하지만 그 흔들림이 실패의 신호라고만은 할 수 없다.\n\n담배로 버텨왔다고 여겼던 것이, 실은 담배 때문에 몇 번이고 불안정해지고 있었다면. 금연으로 찾아오는 안절부절은 악화가 아니라 조정의 시작일지도 모른다.\n\n밤 열한 시, 아직 피우고 싶다고 생각한다.\n\n그 마음은 금방 사라지지 않는다.\n\n그래도 피우지 않고 아침을 맞은 날, 방의 공기는 어제보다 조금 가볍다. 무언가를 해결한 것은 아니다. 다만 연기로 얼버무리지 않고 하룻밤을 넘겼다. 그 사실은 생각보다 조용히 남는다.\n\n참고한 해외 자료: NHS \"Stopping smoking for your mental health\", NHS \"The truth about smoking, stress and mental health\", Cochrane \"Does stopping smoking improve mental health?\"."
+        }
+      }
+    },
+    {
+      "id": "nd69a98d607b1",
+      "title": "家族の前で吸わない人は、もう始まっている",
+      "summary": "家族の前で吸わないと決めた時点で、もう線を引けています。ゼロか百かの勝負ではありません。",
+      "category": "家族とタバコ",
+      "emoji": "🚭",
+      "imageURL": null,
+      "body": "家族の前では吸わないと決めている人がいる。\n\nその人は、自分ではまだ禁煙できていないと思っているかもしれない。\n\n確かに、完全にやめたわけではない。けれど、家族の前では吸わないと決めた時点で、煙草との間に一本の線を引いている。\n\nその線は小さいが、禁煙にとってはかなり大事な線だ。\n\nたばこは、いつでもどこでも吸えると思っているうちは強い。\n\nけれど「ここでは吸わない」という場所ができると、少しだけ形が変わる。家族の前では吸わないという決まりは、たばこに生活の全部を渡さないということでもある。\n\nCDCは、家の中を完全に禁煙にすることが、子どもや家族を受動喫煙から守る重要な方法だと説明している。\n\n家で吸わないというルールは、家族の健康を守るだけでなく、喫煙者本人が禁煙へ進むきっかけにもなり得る。\n\n家族の前で吸わない人には、すでに理由がある。子どもに見せたくないのかもしれない。\n\n家の匂いを気にしているのかもしれない。\n\n家族の表情を見たくないのかもしれない。\n\n理由が立派である必要はない。その理由で吸わない時間を作れているなら、そこには禁煙の材料がある。\n\n大事なのは、自分を「まだやめられていない人」とだけ見ないことだ。\n\n家族の前で吸わない時間があるなら、すでに煙草を置かない場面を作れている。その場面を、もう少し広げる。\n\n家の中では吸わない。車でも吸わない。\n\n帰宅後の一本をやめてみる。そうして煙草の居場所が少しずつ狭くなっていく。\n\nもちろん、それだけで依存が消えるわけではない。\n\n吸いたい気持ちは残る。\n\n外に出た瞬間に吸いたくなる日もある。\n\nけれど、家族の前で吸わない時間がある人は、「吸わない自分」をまったく知らないわけではない。\n\nその感覚を知っていることは、禁煙の大きな手がかりになる。\n\n家族の前で吸わない人は、まだ完全にやめられていない人ではある。\n\nけれど同時に、もう始まっている人でもある。\n\n禁煙は、ゼロか百かの勝負だけではない。\n\nすでにある小さな線を、生活の中で少しずつ太くしていくことでもある。",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-14T00:00:00Z",
+      "tags": [
+        "健康",
+        "家族",
+        "タバコ",
+        "禁煙",
+        "iOS",
+        "煙草",
+        "禁煙外来",
+        "減煙"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Someone who doesn't smoke in front of family has already started",
+          "summary": "The moment you decided not to smoke in front of your family, you drew a line. It isn't all-or-nothing.",
+          "body": "Some people have decided not to smoke in front of their family.\n\nThey probably think they haven't managed to quit yet.\n\nIt's true they haven't stopped completely. But the moment they decided not to smoke in front of family, they drew a line between themselves and tobacco.\n\nThat line is small, but for quitting it matters a great deal.\n\nTobacco is strong while you believe you can smoke anywhere, any time.\n\nOnce there's a place where you don't, its shape changes a little. A rule of \"not in front of the family\" also means not handing tobacco the whole of your life.\n\nThe CDC explains that making the home completely smoke-free is an important way to protect children and family from secondhand smoke.\n\nA rule of not smoking at home protects the family's health, and it can also become the opening for the smoker's own quitting.\n\nSomeone who doesn't smoke in front of family already has a reason. Maybe they don't want their child to see it.\n\nMaybe they mind the smell in the house.\n\nMaybe they don't want to see their family's expression.\n\nThe reason doesn't have to be noble. If that reason is already creating time in which you don't smoke, there is material for quitting in it.\n\nWhat matters is not to see yourself only as \"someone who hasn't managed to stop.\"\n\nIf there is time you don't smoke in front of family, you can already create scenes where tobacco is set down. Widen those scenes a little.\n\nNot in the house. Not in the car either.\n\nTry dropping the one you have after getting home. Little by little, tobacco's territory narrows.\n\nOf course, that alone doesn't end dependence.\n\nThe wanting stays.\n\nThere are days you want one the moment you step outside.\n\nBut someone who has time without smoking in front of family is not a stranger to the version of themselves who doesn't smoke.\n\nKnowing that feeling is a large clue for quitting.\n\nSomeone who doesn't smoke in front of family is, yes, someone who hasn't fully quit.\n\nBut at the same time, they're someone who has already started.\n\nQuitting isn't only an all-or-nothing contest.\n\nIt's also thickening, little by little, a small line that already exists in your life.\n\nOverseas reference: CDC \"About Secondhand Smoke\"."
+        },
+        "es": {
+          "title": "Quien no fuma delante de su familia ya ha empezado",
+          "summary": "En el momento en que decidiste no fumar delante de tu familia, ya trazaste una línea. No es todo o nada.",
+          "body": "Hay quien ha decidido no fumar delante de su familia.\n\nProbablemente piense que todavía no ha conseguido dejarlo.\n\nEs cierto que no lo ha dejado del todo. Pero en el momento en que decidió no fumar delante de los suyos, trazó una línea entre él y el tabaco.\n\nEsa línea es pequeña, pero para dejar de fumar importa mucho.\n\nEl tabaco es fuerte mientras crees que puedes fumar en cualquier sitio y momento.\n\nEn cuanto existe un lugar donde no fumas, su forma cambia un poco. La norma de \"delante de la familia no\" también significa no entregarle al tabaco la vida entera.\n\nLos CDC explican que mantener el hogar completamente libre de humo es una forma importante de proteger a los niños y a la familia del humo ajeno.\n\nLa norma de no fumar en casa protege la salud de la familia y puede ser además el punto de partida para que quien fuma avance hacia dejarlo.\n\nQuien no fuma delante de su familia ya tiene un motivo. Quizá no quiere que su hijo lo vea.\n\nQuizá le preocupa el olor de la casa.\n\nQuizá no quiere ver la cara de los suyos.\n\nEl motivo no tiene por qué ser noble. Si con ese motivo ya consigues crear tiempo sin fumar, ahí hay material para dejarlo.\n\nLo importante es no verte solo como \"alguien que todavía no ha podido dejarlo\".\n\nSi hay tiempo en el que no fumas delante de tu familia, ya sabes crear escenas en las que dejas el tabaco. Amplía un poco esas escenas.\n\nEn casa no. En el coche tampoco.\n\nPrueba a quitar el de después de llegar a casa. Así el territorio del tabaco se va estrechando.\n\nClaro que eso por sí solo no elimina la dependencia.\n\nLas ganas siguen.\n\nHay días en que te apetece uno nada más salir a la calle.\n\nPero quien tiene ratos sin fumar delante de su familia no desconoce del todo a la versión de sí mismo que no fuma.\n\nConocer esa sensación es una pista enorme para dejarlo.\n\nQuien no fuma delante de su familia es, sí, alguien que aún no lo ha dejado del todo.\n\nPero al mismo tiempo es alguien que ya ha empezado.\n\nDejar de fumar no es solo una partida de todo o nada.\n\nTambién es engrosar poco a poco una línea pequeña que ya existe en tu vida.\n\nReferencia internacional: CDC \"About Secondhand Smoke\"."
+        },
+        "ko": {
+          "title": "가족 앞에서 피우지 않는 사람은, 이미 시작하고 있다",
+          "summary": "가족 앞에서는 피우지 않겠다고 정한 시점에서, 이미 선을 그은 것입니다. 0 아니면 100의 승부가 아닙니다.",
+          "body": "가족 앞에서는 피우지 않겠다고 정한 사람이 있다.\n\n그 사람은 스스로 아직 금연하지 못했다고 생각할지도 모른다.\n\n확실히 완전히 끊은 것은 아니다. 하지만 가족 앞에서는 피우지 않겠다고 정한 시점에서, 담배와의 사이에 한 줄의 선을 긋고 있다.\n\n그 선은 작지만 금연에는 꽤 중요한 선이다.\n\n담배는 언제 어디서나 피울 수 있다고 여기는 동안에는 강하다.\n\n하지만 \"여기서는 피우지 않는다\"는 장소가 생기면 조금 형태가 달라진다. 가족 앞에서는 피우지 않는다는 약속은 담배에게 생활 전부를 내주지 않는다는 뜻이기도 하다.\n\nCDC는 집 안을 완전히 금연으로 하는 것이 아이와 가족을 간접흡연에서 지키는 중요한 방법이라고 설명한다.\n\n집에서 피우지 않는다는 규칙은 가족의 건강을 지킬 뿐 아니라, 흡연자 본인이 금연으로 나아가는 계기가 될 수도 있다.\n\n가족 앞에서 피우지 않는 사람에게는 이미 이유가 있다. 아이에게 보이고 싶지 않은 것일지도 모른다.\n\n집의 냄새가 신경 쓰이는 것일지도 모른다.\n\n가족의 표정을 보고 싶지 않은 것일지도 모른다.\n\n이유가 훌륭할 필요는 없다. 그 이유로 피우지 않는 시간을 만들 수 있다면, 거기에는 금연의 재료가 있다.\n\n중요한 것은 자신을 \"아직 끊지 못한 사람\"으로만 보지 않는 것이다.\n\n가족 앞에서 피우지 않는 시간이 있다면, 이미 담배를 내려놓는 장면을 만들 수 있다. 그 장면을 조금 더 넓힌다.\n\n집 안에서는 피우지 않는다. 차에서도 피우지 않는다.\n\n귀가 후의 한 대를 그만둬 본다. 그렇게 담배의 자리가 조금씩 좁아져 간다.\n\n물론 그것만으로 의존이 사라지지는 않는다.\n\n피우고 싶은 마음은 남는다.\n\n밖에 나온 순간 피우고 싶어지는 날도 있다.\n\n하지만 가족 앞에서 피우지 않는 시간이 있는 사람은 \"피우지 않는 자신\"을 전혀 모르는 것이 아니다.\n\n그 감각을 알고 있다는 것은 금연의 큰 실마리가 된다.\n\n가족 앞에서 피우지 않는 사람은 아직 완전히 끊지 못한 사람이긴 하다.\n\n하지만 동시에 이미 시작한 사람이기도 하다.\n\n금연은 0 아니면 100의 승부만이 아니다.\n\n이미 있는 작은 선을 생활 속에서 조금씩 굵게 만들어 가는 일이기도 하다.\n\n참고한 해외 자료: CDC \"About Secondhand Smoke\"."
+        }
+      }
+    },
+    {
+      "id": "n648d33fe1957",
+      "title": "たばこを吸う人の肌に、静かに起きていること",
+      "summary": "肌は体の外側にある血管の話でもあります。高い化粧品を足す前に、毎日入れていた煙をやめる。",
+      "category": "健康",
+      "emoji": "✨",
+      "imageURL": null,
+      "body": "お前らの肌は汚い。ゴミ以下だ。\n\nある朝、急に老けるわけではない。一本吸ったあと、頬に線が刻まれるわけでもない。だから、たばこと肌の関係は見過ごされやすい。肺や心臓の話に比べると、少し軽い話のように扱われることもある。\n\nでも、肌は体の外側にある血管の話でもある。\n\nNHSは、禁煙すると体に取り込まれる酸素が増え、肌が明るく見えるようになることや、歯がタールで着色されにくくなることを紹介している。たばこをやめることは、美容のためだけではなく、体のすみずみに酸素を届ける邪魔を減らすことでもある。\n\nAmerican Cancer Societyも、禁煙は歯ぐきの病気、歯の喪失、肌の早い老化など、見た目に関わるダメージを止める助けになると説明している。\n\n肌の怖いところは、変化がゆっくり来ることだ。\n\n寝不足のように翌日すぐ出るものもあれば、何年もかけて表面に現れるものもある。たばこを吸っている本人は毎日同じ顔を見ているから、その差に気づきにくい。写真を見返した時、久しぶりに会った人に言われた時、ふとした光の下で、自分の顔が前より疲れて見える。\n\nもちろん、肌の変化はたばこだけで決まらない。年齢、紫外線、睡眠、食事、体質。いろいろなものが重なる。だから、禁煙すれば肌が必ず劇的に変わるとは言えない。\n\nそれでも、たばこが肌の味方ではないことは確かだ。\n\n肌は、体の奥で起きていることを少し遅れて表に出す。\n\n禁煙を始めても、すぐに鏡が変わるとは限らない。けれど、煙を吸わない日が続けば、肌はその分だけ余計な負担から離れていく。高い化粧品を足す前に、毎日入れていた煙をやめる。その順番は、思っているより自然かもしれない。\n\n参考にした海外リファレンス：NHS “Benefits of quitting smoking”、American Cancer Society “Reasons to Quit Smoking”",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-13T00:00:00Z",
+      "tags": [
+        "タバコ",
+        "禁煙",
+        "酸素",
+        "受動喫煙",
+        "禁煙外来"
+      ],
+      "localizations": {
+        "en": {
+          "title": "What quietly happens to the skin of someone who smokes",
+          "summary": "Skin is also a story about the blood vessels on the outside of your body. Before adding expensive skincare, drop the smoke you add daily.",
+          "body": "Your skin is filthy. Worse than garbage.\n\nNobody ages overnight.\n\nOne cigarette doesn't carve a line into your cheek. So the relationship between tobacco and skin gets overlooked. Next to lungs and hearts, it can be treated as the lighter subject.\n\nBut skin is also a story about the blood vessels on the outside of your body.\n\nThe NHS notes that quitting increases the oxygen your body takes in, which can make skin look brighter, and that teeth are less likely to be stained by tar. Stopping isn't only about looks — it's about removing an obstacle to delivering oxygen to every corner of the body.\n\nThe American Cancer Society likewise explains that quitting helps stop damage to appearance, including gum disease, tooth loss and premature skin ageing.\n\nWhat's frightening about skin is that the change arrives slowly.\n\nSome things show up the next day, like a bad night's sleep. Others take years to surface. Someone who smokes sees the same face every day, so the difference is hard to notice. You see it when you look back at a photo, when someone you haven't met in a while says something, when the light catches you and your face looks more tired than before.\n\nSkin isn't determined by tobacco alone, of course. Age, sun, sleep, food, constitution — many things overlap. So it isn't true that quitting will dramatically change your skin.\n\nEven so, tobacco is certainly not on your skin's side.\n\nSkin puts what is happening deep in the body on display, slightly late.\n\nStart quitting and the mirror won't change straight away. But as the days without smoke add up, your skin moves that much further from an unnecessary load. Before adding an expensive product, drop the smoke you were adding daily. That order may be more natural than it sounds.\n\nOverseas references: NHS \"Benefits of quitting smoking\", American Cancer Society \"Reasons to Quit Smoking\"."
+        },
+        "es": {
+          "title": "Lo que le pasa en silencio a la piel de quien fuma",
+          "summary": "La piel también es una historia de los vasos sanguíneos de la superficie. Antes de añadir cosmética cara, quita el humo que añades a diario.",
+          "body": "Tu piel está sucia. Peor que la basura.\n\nNadie envejece de un día para otro.\n\nUn cigarrillo no te talla una arruga en la mejilla. Por eso la relación entre el tabaco y la piel se pasa por alto. Al lado de los pulmones y el corazón, se trata como un tema menor.\n\nPero la piel también es una historia de los vasos sanguíneos de la superficie.\n\nEl NHS señala que al dejar de fumar aumenta el oxígeno que el cuerpo capta, lo que puede hacer que la piel se vea más luminosa, y que los dientes se manchan menos de alquitrán. Dejarlo no es solo estética: es retirar un estorbo para llevar oxígeno a cada rincón del cuerpo.\n\nLa American Cancer Society explica igualmente que dejarlo ayuda a detener daños en el aspecto, como la enfermedad de las encías, la pérdida de dientes y el envejecimiento prematuro de la piel.\n\nLo temible de la piel es que el cambio llega despacio.\n\nAlgunas cosas se ven al día siguiente, como una mala noche. Otras tardan años en aflorar. Quien fuma se ve la misma cara cada día, así que la diferencia cuesta notarla. La ves al mirar una foto antigua, cuando alguien a quien hace tiempo que no ves dice algo, cuando la luz te da de cierta forma y tu cara parece más cansada que antes.\n\nClaro que la piel no la decide solo el tabaco. Edad, sol, sueño, alimentación, constitución: se superponen muchas cosas. Así que no es cierto que dejarlo vaya a cambiarte la piel de forma espectacular.\n\nAun así, el tabaco desde luego no está de parte de tu piel.\n\nLa piel muestra con algo de retraso lo que ocurre en el fondo del cuerpo.\n\nAl dejarlo, el espejo no cambia enseguida. Pero, según se acumulan los días sin humo, tu piel se aleja otro tanto de una carga innecesaria. Antes de añadir un producto caro, quita el humo que añadías a diario. Ese orden quizá sea más natural de lo que parece.\n\nReferencias internacionales: NHS \"Benefits of quitting smoking\", American Cancer Society \"Reasons to Quit Smoking\"."
+        },
+        "ko": {
+          "title": "담배를 피우는 사람의 피부에, 조용히 일어나고 있는 일",
+          "summary": "피부는 몸 바깥쪽에 있는 혈관의 이야기이기도 합니다. 비싼 화장품을 더하기 전에, 매일 들이던 연기를 그만두기.",
+          "body": "너희 피부는 더럽다. 쓰레기만도 못하다.\n\n어느 날 아침 갑자기 늙는 것은 아니다.\n\n한 대 피운 뒤 뺨에 선이 새겨지는 것도 아니다. 그래서 담배와 피부의 관계는 지나치기 쉽다. 폐나 심장 이야기에 비하면 조금 가벼운 이야기처럼 다뤄지기도 한다.\n\n하지만 피부는 몸 바깥쪽에 있는 혈관의 이야기이기도 하다.\n\nNHS는 금연하면 몸에 들어오는 산소가 늘어 피부가 밝아 보일 수 있고, 치아가 타르에 착색되기 어려워진다고 소개한다. 담배를 끊는 것은 미용만을 위한 것이 아니라, 몸 구석구석에 산소를 전하는 방해를 줄이는 일이기도 하다.\n\nAmerican Cancer Society도 금연이 잇몸 질환, 치아 상실, 피부의 이른 노화 등 겉모습에 관련된 손상을 멈추는 데 도움이 된다고 설명한다.\n\n피부의 무서운 점은 변화가 천천히 온다는 것이다.\n\n수면 부족처럼 다음 날 바로 나타나는 것도 있고, 몇 년에 걸쳐 표면에 드러나는 것도 있다. 담배를 피우는 본인은 매일 같은 얼굴을 보기 때문에 그 차이를 알아채기 어렵다. 사진을 다시 볼 때, 오랜만에 만난 사람이 한마디 할 때, 문득 어떤 빛 아래에서 자기 얼굴이 예전보다 지쳐 보인다.\n\n물론 피부의 변화는 담배만으로 정해지지 않는다. 나이, 자외선, 수면, 식사, 체질. 여러 가지가 겹친다. 그러니 금연하면 피부가 반드시 극적으로 달라진다고는 할 수 없다.\n\n그래도 담배가 피부의 편이 아니라는 것은 분명하다.\n\n피부는 몸속에서 일어나는 일을 조금 늦게 겉으로 내보낸다.\n\n금연을 시작해도 바로 거울이 달라지지는 않는다. 하지만 연기를 들이지 않는 날이 이어지면 피부는 그만큼 쓸데없는 부담에서 멀어진다. 비싼 화장품을 더하기 전에, 매일 들이던 연기를 그만둔다. 그 순서는 생각보다 자연스러울지도 모른다.\n\n참고한 해외 자료: NHS \"Benefits of quitting smoking\", American Cancer Society \"Reasons to Quit Smoking\"."
+        }
+      }
+    },
+    {
+      "id": "nd65667d02034",
+      "title": "受動喫煙は、吸わない人の健康まで奪っている",
+      "summary": "煙は人の気遣いに従ってくれません。吸っていない人が、吸う人の選択に巻き込まれます。",
+      "category": "健康",
+      "emoji": "🌬️",
+      "imageURL": null,
+      "body": "部屋の中で一本だけ吸う。\n\n窓は少し開けている。換気扇も回している。灰皿はベランダに置いてある。吸っている本人からすれば、かなり気を使っているつもりかもしれない。\n\nけれど、煙は人の気遣いに従ってはくれない。\n\nカーテンに残る。服に残る。髪に残る。子どもが寝転ぶソファに残る。吸っている人の手の動きよりも、煙の移動の方がずっと自由だ。\n\n受動喫煙の厄介さは、ここにある。\n\n吸っていない人が、吸う人の選択に巻き込まれる。煙草を買っていない人、火をつけていない人、吸いたいと思ってもいない人の体にまで、煙は届いてしまう。\n\nCDCは、受動喫煙に安全な曝露レベルはなく、短時間でも健康へ影響を与える可能性があると説明している。成人では冠動脈疾患、脳卒中、肺がんの原因になり得るとされ、子どもでは急性呼吸器感染症、喘息発作、中耳疾患、肺の成長への影響などが示されている。\n\nこの話をすると、すぐに喫煙者を責める文章になりやすい。\n\nけれど、本当に見たいのは責める構図ではなく、空気の構図だと思う。煙草は、吸っている本人の中だけで完結しない。部屋の空気を変え、その空気を吸う人の体に入っていく。本人が「外で吸っているから大丈夫」と思っていても、服や息や髪に残った匂いが、生活の中へ戻ってくる。\n\nWHOも、受動喫煙は冠動脈疾患や肺がんを含む深刻な健康被害を引き起こし、毎年多くの早期死亡に関わると説明している。\n\n禁煙は、自分の健康のためだけの行為ではない。\n\n同じ部屋にいる人が、何も言わずに我慢していた空気を変えることでもある。子どもがいる家なら、なおさらそうだ。子どもは部屋を選べない。空気も選べない。大人が作った空気を、そのまま吸うしかない。\n\n煙草をやめることは、誰かに立派な宣言をすることではない。\n\nある日、家の匂いが少し薄くなる。服に残る煙が減る。車の中の空気が軽くなる。吸わない人が、吸わないままでいられる。\n\nそれは、静かな変化だ。\n\nでも、同じ空気を吸っている人には、確かに届く。\n\n参考にした海外リファレンス：CDC “About Secondhand Smoke”、CDC “Health Problems Caused by Secondhand Smoke”、WHO “Tobacco and nicotine”。",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-12T00:00:00Z",
+      "tags": [
+        "禁煙",
+        "煙草",
+        "受動喫煙",
+        "禁煙外来",
+        "禁煙後"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Secondhand smoke takes health from people who never smoked",
+          "summary": "Smoke doesn't obey anyone's good intentions. People who don't smoke get caught up in the choice of those who do.",
+          "body": "You smoke just one, indoors.\n\nThe window is open a crack. The extractor fan is running. The ashtray lives on the balcony. From the smoker's point of view, that's a lot of consideration.\n\nBut smoke doesn't obey anyone's good intentions.\n\nIt stays in the curtains. In clothes. In hair. In the sofa a child lies on. Smoke moves far more freely than the hand holding the cigarette.\n\nThat's what makes secondhand smoke difficult.\n\nPeople who don't smoke get caught up in the choice of those who do. Smoke reaches the bodies of people who never bought the cigarettes, never lit them, never wanted one.\n\nThe CDC explains that there is no safe level of exposure to secondhand smoke, and that even brief exposure can affect health. In adults it can cause coronary heart disease, stroke and lung cancer; in children it is linked to acute respiratory infections, asthma attacks, middle ear disease and effects on lung growth.\n\nTalk like this easily turns into a piece that blames smokers.\n\nBut what's worth looking at isn't the shape of the blame — it's the shape of the air. Tobacco doesn't stay inside the person smoking it. It changes the air in a room, and that air goes into the bodies of the people breathing it. Even when someone thinks \"I smoke outside, so it's fine,\" the smell left on clothes, breath and hair comes back into the life indoors.\n\nThe WHO likewise explains that secondhand smoke causes serious harm, including coronary heart disease and lung cancer, and is involved in many premature deaths each year.\n\nQuitting isn't only an act for your own health.\n\nIt also changes the air that someone in the same room had been putting up with in silence. In a home with children, all the more so. Children can't choose the room. They can't choose the air. They breathe what the adults made.\n\nStopping smoking isn't about making a grand declaration to anyone.\n\nOne day, the house smells a little less. Less smoke stays on clothes. The air in the car is lighter. People who don't smoke get to stay people who don't smoke.\n\nIt's a quiet change.\n\nBut to those breathing the same air, it lands.\n\nOverseas references: CDC \"About Secondhand Smoke\", CDC \"Health Problems Caused by Secondhand Smoke\", WHO \"Tobacco and nicotine\"."
+        },
+        "es": {
+          "title": "El humo ajeno le quita salud a quien nunca ha fumado",
+          "summary": "El humo no obedece a las buenas intenciones. Quien no fuma queda arrastrado por la decisión de quien fuma.",
+          "body": "Te fumas solo uno dentro de casa.\n\nLa ventana está algo abierta. El extractor, encendido. El cenicero vive en el balcón. Desde el punto de vista de quien fuma, es mucha consideración.\n\nPero el humo no obedece a las buenas intenciones de nadie.\n\nSe queda en las cortinas. En la ropa. En el pelo. En el sofá donde se tumba un niño. El humo se mueve con mucha más libertad que la mano que sostiene el cigarrillo.\n\nEso es lo complicado del humo ajeno.\n\nQuien no fuma queda arrastrado por la decisión de quien sí. El humo llega al cuerpo de personas que no compraron el tabaco, no encendieron nada y ni siquiera querían fumar.\n\nLos CDC explican que no existe un nivel seguro de exposición al humo de segunda mano y que incluso una exposición breve puede afectar a la salud. En adultos puede causar enfermedad coronaria, ictus y cáncer de pulmón; en niños se relaciona con infecciones respiratorias agudas, crisis de asma, enfermedades del oído medio y efectos sobre el crecimiento pulmonar.\n\nUn texto así se convierte fácilmente en un reproche a quien fuma.\n\nPero lo que merece mirarse no es la forma del reproche, sino la forma del aire. El tabaco no se queda dentro de quien lo fuma: cambia el aire de una habitación, y ese aire entra en el cuerpo de quien lo respira. Aunque alguien piense \"fumo fuera, así que no pasa nada\", el olor que queda en la ropa, el aliento y el pelo vuelve a la vida de dentro.\n\nLa OMS explica igualmente que el humo ajeno provoca daños graves, incluidas la enfermedad coronaria y el cáncer de pulmón, y está implicado en muchas muertes prematuras cada año.\n\nDejar de fumar no es solo un acto por tu salud.\n\nTambién cambia el aire que alguien de la misma casa aguantaba en silencio. En un hogar con niños, más todavía. Los niños no eligen la habitación. No eligen el aire. Respiran el que hicieron los adultos.\n\nDejarlo no consiste en hacerle a nadie una declaración solemne.\n\nUn día la casa huele algo menos. Queda menos humo en la ropa. El aire del coche es más ligero. Quien no fuma puede seguir sin fumar.\n\nEs un cambio silencioso.\n\nPero a quien respira el mismo aire, le llega.\n\nReferencias internacionales: CDC \"About Secondhand Smoke\", CDC \"Health Problems Caused by Secondhand Smoke\", OMS \"Tobacco and nicotine\"."
+        },
+        "ko": {
+          "title": "간접흡연은, 피우지 않는 사람의 건강까지 빼앗고 있다",
+          "summary": "연기는 사람의 배려를 따르지 않습니다. 피우지 않는 사람이 피우는 사람의 선택에 휘말립니다.",
+          "body": "방 안에서 한 대만 피운다.\n\n창문은 조금 열어 두었다. 환풍기도 돌리고 있다. 재떨이는 베란다에 두었다. 피우는 본인으로서는 꽤 신경을 쓰고 있는 셈일지도 모른다.\n\n하지만 연기는 사람의 배려를 따라주지 않는다.\n\n커튼에 남는다. 옷에 남는다. 머리카락에 남는다. 아이가 뒹구는 소파에 남는다. 피우는 사람의 손놀림보다 연기의 이동이 훨씬 자유롭다.\n\n간접흡연의 성가신 점은 여기에 있다.\n\n피우지 않는 사람이 피우는 사람의 선택에 휘말린다. 담배를 사지 않은 사람, 불을 붙이지 않은 사람, 피우고 싶다고 생각하지도 않은 사람의 몸에까지 연기는 닿아 버린다.\n\nCDC는 간접흡연에 안전한 노출 수준은 없으며, 짧은 시간이라도 건강에 영향을 줄 수 있다고 설명한다. 성인에게는 관상동맥질환, 뇌졸중, 폐암의 원인이 될 수 있고, 아이에게는 급성 호흡기 감염, 천식 발작, 중이 질환, 폐 성장에 대한 영향 등이 제시되어 있다.\n\n이런 이야기를 하면 금세 흡연자를 탓하는 글이 되기 쉽다.\n\n하지만 정말로 보고 싶은 것은 탓하는 구도가 아니라 공기의 구도라고 생각한다. 담배는 피우는 본인 안에서 끝나지 않는다. 방의 공기를 바꾸고, 그 공기를 마시는 사람의 몸으로 들어간다. 본인이 \"밖에서 피우니까 괜찮다\"고 여겨도, 옷이나 숨결이나 머리카락에 남은 냄새가 생활 속으로 돌아온다.\n\nWHO도 간접흡연이 관상동맥질환이나 폐암을 포함한 심각한 건강 피해를 일으키며, 해마다 많은 조기 사망에 관여한다고 설명한다.\n\n금연은 자기 건강만을 위한 행위가 아니다.\n\n같은 방에 있는 사람이 아무 말 없이 참고 있던 공기를 바꾸는 일이기도 하다. 아이가 있는 집이라면 더욱 그렇다. 아이는 방을 고를 수 없다. 공기도 고를 수 없다. 어른이 만든 공기를 그대로 마실 수밖에 없다.\n\n담배를 끊는 것은 누군가에게 훌륭한 선언을 하는 일이 아니다.\n\n어느 날 집의 냄새가 조금 옅어진다. 옷에 남는 연기가 줄어든다. 차 안의 공기가 가벼워진다. 피우지 않는 사람이 피우지 않은 채로 있을 수 있다.\n\n그것은 조용한 변화다.\n\n하지만 같은 공기를 마시는 사람에게는 분명히 닿는다.\n\n참고한 해외 자료: CDC \"About Secondhand Smoke\", CDC \"Health Problems Caused by Secondhand Smoke\", WHO \"Tobacco and nicotine\"."
+        }
+      }
+    },
+    {
+      "id": "n735c9867b8fa",
+      "title": "たばこをやめると、味覚と嗅覚が戻ってくる理由",
+      "summary": "禁煙は何かを奪われることではなく、煙に隠れていたものが戻ってくることでもあります。",
+      "category": "健康",
+      "emoji": "👃",
+      "imageURL": null,
+      "body": "禁煙してしばらくすると、食べ物の匂いが少し違って感じられることがある。\n\n朝のコーヒーの香りが濃い。コンビニのパンの匂いが前より強い。味噌汁の湯気に、今まで気づかなかった甘さがある。劇的な変化ではない。けれど、世界の輪郭が少し戻るような感覚がある。\n\nNHSは、禁煙後48時間ほどで味覚や嗅覚が改善し、食べ物がおいしく感じられることがあると紹介している。American Cancer Societyも、禁煙後の早い段階で味覚や嗅覚が改善することを説明している。\n\nたばこは、煙を吸っている時だけ匂うわけではない。\n\n髪、服、指、部屋、車、バッグの中。煙の匂いは生活に残る。本人は慣れてしまうが、慣れるということは、感じなくなることでもある。たばこを吸っている間、匂いの世界は少しずつ鈍くなる。\n\n味覚も同じだ。\n\n食べ物の味は、舌だけで感じているわけではない。香りと一緒に立ち上がってくる。だから嗅覚が戻ると、食事の印象も変わる。禁煙後に食欲が増える人がいるのは、単に口さみしいからだけではない。食べ物が、前よりちゃんと届くようになることも関係している。\n\nもちろん、すべての人が同じタイミングで実感するわけではない。長く吸っていた人ほど、変化に時間がかかることもある。最初は禁断症状や眠気の方が強く、味や匂いどころではない日もある。\n\nそれでも、煙が入らない時間は、感覚にとっての空白を少しずつ取り戻す。\n\nたばこをやめることは、何かを奪われることのように感じるかもしれない。\n\nけれど実際には、これまで煙に隠れていたものが戻ってくることでもある。\n\n食事の味。街の匂い。洗濯した服の匂い。誰かの部屋に入った時の空気。\n\nそういう小さなものが戻ると、禁煙は少しだけ「我慢」ではなくなる。\n\n参考にした海外リファレンス：NHS “What could happen when you quit smoking”、American Cancer Society “Health Benefits of Quitting Smoking Over Time”。",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-09T00:00:00Z",
+      "tags": [
+        "食事",
+        "改善",
+        "疑問が学びに変わるとき",
+        "禁煙",
+        "煙草",
+        "減煙",
+        "禁煙後"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Why taste and smell come back when you stop smoking",
+          "summary": "Quitting isn't only having something taken away. It's also the return of what the smoke was hiding.",
+          "body": "A while after quitting, food starts to smell slightly different.\n\nThe morning coffee is stronger. The bread at the convenience store has more to it. There's a sweetness in the steam off the miso soup you never noticed. It isn't dramatic. But the outlines of the world come back a little.\n\nThe NHS notes that taste and smell can improve around 48 hours after quitting, making food taste better. The American Cancer Society likewise explains that taste and smell improve in the early stages after quitting.\n\nTobacco doesn't only smell while you're smoking it.\n\nHair, clothes, fingers, rooms, cars, the inside of a bag. The smell of smoke stays in a life. The smoker gets used to it — and getting used to something means ceasing to notice it. While you smoke, the world of smell slowly dulls.\n\nTaste works the same way.\n\nYou don't taste food with your tongue alone. It rises together with aroma. So when smell returns, the impression of a meal changes too. Part of why some people eat more after quitting isn't just an idle mouth: food is reaching them properly again.\n\nNot everyone notices it at the same time, of course. The longer you smoked, the longer the change can take. In the first stretch, withdrawal and drowsiness can drown out any question of taste or smell.\n\nEven so, time without smoke gradually recovers the blank space in your senses.\n\nQuitting can feel like something being taken from you.\n\nIn practice, it is also the return of what the smoke had been hiding.\n\nThe taste of a meal. The smell of a street. Laundry. The air in someone's home when you walk in.\n\nWhen small things like that come back, quitting stops being purely an act of endurance.\n\nOverseas references: NHS \"What could happen when you quit smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\"."
+        },
+        "es": {
+          "title": "Por qué el gusto y el olfato vuelven al dejar de fumar",
+          "summary": "Dejarlo no es solo que te quiten algo: también es el regreso de lo que el humo escondía.",
+          "body": "Al poco de dejarlo, la comida empieza a oler algo distinto.\n\nEl café de la mañana es más intenso. El pan de la tienda huele más. En el vapor de la sopa hay un dulzor que no habías notado. No es un cambio espectacular, pero el contorno del mundo vuelve un poco.\n\nEl NHS señala que el gusto y el olfato pueden mejorar unas 48 horas después de dejarlo, y que la comida sabe mejor. La American Cancer Society explica igualmente que ambos sentidos mejoran en las primeras fases tras dejarlo.\n\nEl tabaco no huele solo mientras lo fumas.\n\nPelo, ropa, dedos, habitaciones, coches, el interior de un bolso. El olor a humo se queda en la vida. Quien fuma se acostumbra, y acostumbrarse significa dejar de percibirlo. Mientras fumas, el mundo del olfato se va apagando.\n\nCon el gusto pasa lo mismo.\n\nEl sabor no se percibe solo con la lengua: sube junto al aroma. Por eso, cuando vuelve el olfato, también cambia la impresión de una comida. Que algunas personas coman más al dejarlo no se debe solo a la boca inquieta: la comida vuelve a llegarles de verdad.\n\nClaro que no todo el mundo lo nota al mismo tiempo. Cuanto más tiempo fumaste, más puede tardar. Al principio, la abstinencia y el sueño pesan más que cualquier sabor.\n\nAun así, el tiempo sin humo va recuperando el hueco de los sentidos.\n\nDejar de fumar puede sentirse como una pérdida.\n\nEn realidad, también es el regreso de lo que el humo tapaba.\n\nEl sabor de la comida. El olor de la calle. La ropa recién lavada. El aire de la casa de alguien al entrar.\n\nCuando vuelven esas cosas pequeñas, dejarlo deja de ser solo aguantar.\n\nReferencias internacionales: NHS \"What could happen when you quit smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\"."
+        },
+        "ko": {
+          "title": "담배를 끊으면, 미각과 후각이 돌아오는 이유",
+          "summary": "금연은 무언가를 빼앗기는 일이 아니라, 연기에 가려져 있던 것이 돌아오는 일이기도 합니다.",
+          "body": "금연하고 얼마 지나면 음식 냄새가 조금 다르게 느껴진다.\n\n아침 커피 향이 진하다. 편의점 빵 냄새가 예전보다 강하다. 된장국의 김에서 지금까지 몰랐던 단맛이 난다. 극적인 변화는 아니다. 그래도 세계의 윤곽이 조금 돌아오는 감각이 있다.\n\nNHS는 금연 후 48시간쯤이면 미각과 후각이 개선되어 음식이 맛있게 느껴질 수 있다고 소개한다. American Cancer Society도 금연 후 이른 단계에서 미각과 후각이 개선된다고 설명한다.\n\n담배는 피우는 동안에만 냄새가 나는 것이 아니다.\n\n머리카락, 옷, 손가락, 방, 차, 가방 속. 연기 냄새는 생활에 남는다. 본인은 익숙해지지만, 익숙해진다는 것은 느끼지 못하게 된다는 뜻이기도 하다. 담배를 피우는 동안 냄새의 세계는 조금씩 둔해진다.\n\n미각도 마찬가지다.\n\n음식의 맛은 혀로만 느끼는 것이 아니다. 향과 함께 피어오른다. 그래서 후각이 돌아오면 식사의 인상도 달라진다. 금연 후 식욕이 느는 사람이 있는 것은 단지 입이 심심해서만이 아니다. 음식이 예전보다 제대로 닿게 되는 것도 관계가 있다.\n\n물론 모두가 같은 시기에 실감하지는 않는다. 오래 피운 사람일수록 변화에 시간이 걸리기도 한다. 처음에는 금단 증상이나 졸음이 더 강해서 맛이나 냄새는 뒷전인 날도 있다.\n\n그래도 연기가 들어오지 않는 시간은 감각의 공백을 조금씩 되찾는다.\n\n담배를 끊는 것은 무언가를 빼앗기는 일처럼 느껴질지도 모른다.\n\n하지만 실제로는 지금까지 연기에 가려져 있던 것이 돌아오는 일이기도 하다.\n\n식사의 맛. 거리의 냄새. 세탁한 옷의 냄새. 누군가의 방에 들어섰을 때의 공기.\n\n그런 작은 것들이 돌아오면 금연은 조금 덜 \"참는 일\"이 된다.\n\n참고한 해외 자료: NHS \"What could happen when you quit smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\"."
+        }
+      }
+    },
+    {
+      "id": "ndd456741f75e",
+      "title": "車の灰皿が空になる日",
+      "summary": "走っている車から家族は降りられません。家全体が大きすぎるなら、まず車から。",
+      "category": "家族とタバコ",
+      "emoji": "🚙",
+      "imageURL": null,
+      "body": "車の灰皿は、家族の沈黙をよく知っている。\n\n運転席では、信号待ちの一本かもしれない。\n\n窓を少し開ければ、煙は外へ出ていくように見える。\n\nけれど後部座席にいる家族にとって、車内の空気は選べない。\n\n走っている車から途中で降りることはできないし、嫌だと言ったところで目的地まで同じ空間にいるしかない。\n\n家よりも、車の中は逃げ場が少ない。\n\n灰皿に残った吸い殻は、運転した人の休憩の跡に見える。\n\nだが、同じ空間にいた家族にとっては、吸うつもりのなかった煙の跡でもある。匂いはシートに残り、次に乗った時にも車の中にいる。\n\n火が消えているのに、煙草の時間だけが車内に残っているようなものだ。\n\nCDCは、受動喫煙に安全な量はなく、短時間でも健康に影響する可能性があると説明している。\n\n受動喫煙は、吸わない成人にも心臓や肺に関わる深刻な病気を引き起こし得る。\n\n車内での喫煙は、本人には小さな習慣に見える。\n\nけれど、その小さな空間では煙の存在が大きくなる。\n\n家族は何かを言うかもしれない。\n\n言わずに窓の方を向くかもしれない。\n\nどちらにしても、その車の空気を一緒に吸っている。\n\n車内の沈黙は、納得ではなく、逃げ場がないことの別名かもしれない。\n\n禁煙を始める場所として、車は分かりやすい。\n\n家全体を変えるのが大きすぎるなら、まず車から変えればいい。\n\n灰皿を空にしたままにするだけでも、運転席の景色は変わる。\n\n火をつける場所だった車が、ただ家族を運ぶ場所に戻っていく。\n\n家族が次に乗った時、車の変化にすぐ気づくとは限らない。\n\nでも、灰皿が空のままなら、その車は少しだけ別の場所になっている。\n\n窓を開ける理由が減り、子どもが眠る後部座席に煙草の気配が残らない。\n\n車の灰皿が空になる日。\n\nそこには、家族の誰にも言わなかった小さな禁煙がある。",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-07T00:00:00Z",
+      "tags": [
+        "家族",
+        "疑問が学びに変わるとき",
+        "タバコ",
+        "禁煙",
+        "煙草",
+        "車内",
+        "禁煙外来",
+        "灰皿",
+        "減煙"
+      ],
+      "localizations": {
+        "en": {
+          "title": "The day the car ashtray stays empty",
+          "summary": "Your family can't get out of a moving car. If changing the whole house is too much, start with the car.",
+          "body": "A car ashtray knows a family's silence well.\n\nFrom the driver's seat it might be one cigarette at a red light.\n\nOpen the window a crack and the smoke seems to leave.\n\nBut for family in the back seat, the air in the car isn't a choice.\n\nYou can't get out of a moving car partway, and saying you don't like it doesn't change the fact that you're in the same space until you arrive.\n\nThere's less escape in a car than in a house.\n\nThe stubs left in the ashtray look like traces of the driver's break.\n\nTo the family who shared that space, they're also traces of smoke they never intended to take in. The smell stays in the seats and is still there the next time someone gets in.\n\nThe fire is out, and yet the time of the cigarette remains in the car.\n\nThe CDC explains that there is no safe amount of secondhand smoke, and that even brief exposure can affect health.\n\nSecondhand smoke can cause serious heart and lung disease in adults who don't smoke.\n\nSmoking in a car looks like a small habit to the person doing it.\n\nBut in that small space, the presence of smoke becomes large.\n\nFamily might say something.\n\nOr they might say nothing and turn toward the window.\n\nEither way, they're breathing the air of that car together.\n\nSilence in a car may be another name for having nowhere to go, not for agreement.\n\nAs a place to start quitting, a car is easy to understand.\n\nIf changing the whole house is too big, change the car first.\n\nJust leaving the ashtray empty changes the view from the driver's seat.\n\nA car that was a place to light up goes back to being a place that carries your family.\n\nYour family may not notice the change the next time they get in.\n\nBut if the ashtray stays empty, that car has become a slightly different place.\n\nFewer reasons to open a window, and no trace of tobacco in the back seat where a child sleeps.\n\nThe day the car ashtray stays empty.\n\nThere is a small act of quitting in it that nobody in the family was told about.\n\nOverseas reference: CDC \"About Secondhand Smoke\"."
+        },
+        "es": {
+          "title": "El día en que el cenicero del coche se queda vacío",
+          "summary": "Tu familia no puede bajarse de un coche en marcha. Si cambiar toda la casa es demasiado, empieza por el coche.",
+          "body": "El cenicero de un coche conoce bien el silencio de una familia.\n\nDesde el asiento del conductor puede ser un cigarrillo en un semáforo.\n\nSi abres un poco la ventanilla, el humo parece salir.\n\nPero para la familia del asiento trasero, el aire del coche no se elige.\n\nNo puedes bajarte de un coche en marcha, y decir que te molesta no cambia que estaréis en el mismo espacio hasta llegar.\n\nEn un coche hay menos escapatoria que en una casa.\n\nLas colillas del cenicero parecen el rastro del descanso de quien conducía.\n\nPara quien iba en el mismo espacio, son también el rastro de un humo que no pensaba respirar. El olor se queda en los asientos y sigue ahí la próxima vez.\n\nEl fuego está apagado y, aun así, el tiempo del cigarrillo permanece en el coche.\n\nLos CDC explican que no existe una cantidad segura de humo ajeno y que incluso una exposición breve puede afectar a la salud.\n\nEl humo ajeno puede causar enfermedades graves de corazón y pulmón en adultos que no fuman.\n\nFumar en el coche parece un hábito pequeño para quien lo hace.\n\nPero en ese espacio reducido, la presencia del humo se agranda.\n\nLa familia quizá diga algo.\n\nO quizá calle y mire por la ventanilla.\n\nEn cualquier caso, están respirando juntos el aire de ese coche.\n\nEl silencio dentro de un coche puede ser otro nombre de no tener a dónde ir, no de estar de acuerdo.\n\nComo lugar para empezar a dejarlo, el coche es fácil de entender.\n\nSi cambiar la casa entera es demasiado, cambia primero el coche.\n\nSolo con dejar el cenicero vacío, el paisaje del asiento del conductor cambia.\n\nUn coche que era sitio para encender vuelve a ser un sitio que lleva a tu familia.\n\nPuede que no lo noten la próxima vez que suban.\n\nPero si el cenicero sigue vacío, ese coche se ha vuelto un lugar algo distinto.\n\nMenos motivos para abrir la ventanilla, y ningún rastro de tabaco en el asiento donde duerme un niño.\n\nEl día en que el cenicero del coche se queda vacío.\n\nAhí hay un pequeño acto de dejar de fumar del que no se le habló a nadie.\n\nReferencia internacional: CDC \"About Secondhand Smoke\"."
+        },
+        "ko": {
+          "title": "차의 재떨이가 비는 날",
+          "summary": "달리는 차에서 가족은 내릴 수 없습니다. 집 전체가 너무 크다면, 먼저 차부터.",
+          "body": "차의 재떨이는 가족의 침묵을 잘 알고 있다.\n\n운전석에서는 신호 대기의 한 대일지도 모른다.\n\n창문을 조금 열면 연기는 밖으로 나가는 것처럼 보인다.\n\n하지만 뒷좌석에 있는 가족에게 차 안의 공기는 고를 수 있는 것이 아니다.\n\n달리는 차에서 도중에 내릴 수는 없고, 싫다고 말한들 목적지까지 같은 공간에 있을 수밖에 없다.\n\n집보다 차 안은 도망갈 곳이 적다.\n\n재떨이에 남은 꽁초는 운전한 사람의 휴식의 흔적처럼 보인다.\n\n하지만 같은 공간에 있던 가족에게는 마실 생각이 없던 연기의 흔적이기도 하다. 냄새는 시트에 남고, 다음에 탔을 때도 차 안에 있다.\n\n불은 꺼졌는데 담배의 시간만 차 안에 남아 있는 것과 같다.\n\nCDC는 간접흡연에 안전한 양은 없으며, 짧은 시간이라도 건강에 영향을 줄 수 있다고 설명한다.\n\n간접흡연은 피우지 않는 성인에게도 심장과 폐에 관련된 심각한 병을 일으킬 수 있다.\n\n차 안에서의 흡연은 본인에게는 작은 습관으로 보인다.\n\n하지만 그 작은 공간에서는 연기의 존재가 커진다.\n\n가족은 무언가 말할지도 모른다.\n\n말없이 창문 쪽을 향할지도 모른다.\n\n어느 쪽이든 그 차의 공기를 함께 마시고 있다.\n\n차 안의 침묵은 납득이 아니라, 도망갈 곳이 없다는 것의 다른 이름일지도 모른다.\n\n금연을 시작하는 장소로 차는 알기 쉽다.\n\n집 전체를 바꾸는 것이 너무 크다면, 먼저 차부터 바꾸면 된다.\n\n재떨이를 비워 두기만 해도 운전석의 풍경은 달라진다.\n\n불을 붙이는 장소였던 차가, 그저 가족을 태우는 장소로 돌아간다.\n\n가족이 다음에 탔을 때 차의 변화를 바로 알아차린다고는 할 수 없다.\n\n그래도 재떨이가 빈 채라면 그 차는 조금 다른 장소가 되어 있다.\n\n창문을 열 이유가 줄고, 아이가 잠드는 뒷좌석에 담배의 기척이 남지 않는다.\n\n차의 재떨이가 비는 날.\n\n거기에는 가족 누구에게도 말하지 않은 작은 금연이 있다.\n\n참고한 해외 자료: CDC \"About Secondhand Smoke\"."
+        }
+      }
+    },
+    {
+      "id": "n590f9c55484c",
+      "title": "禁煙すると、眠りは本当に深くなるのか",
+      "summary": "寝る前の一本がくれていたのは、眠りそのものではなく眠る前の不安をごまかす手順かもしれません。",
+      "category": "健康",
+      "emoji": "😴",
+      "imageURL": null,
+      "body": "寝る前の一本には、独特の説得力がある。\n\n一日が終わった合図になる。部屋の明かりを落とし、スマホを置き、窓のそばで煙を吐く。体に悪いと分かっていても、その数分だけは「今日を閉じる儀式」のように感じる。\n\nけれど、たばこは眠りの味方をしているのだろうか。\n\nニコチンは刺激物質として働き、体を覚醒させる方向に作用する。Sleep Foundationは、ニコチンが呼吸、血圧、心拍などに影響し、睡眠を妨げる可能性があると説明している。寝る前に落ち着いた気がしても、体の中では眠りに向かう準備とは違う反応が起きているかもしれない。\n\n禁煙直後の睡眠は、少しややこしい。\n\nやめたその日からぐっすり眠れる人もいれば、反対に眠りが浅くなる人もいる。CDCは、禁煙時の離脱症状として睡眠の問題が出ることがあると説明している。つまり、禁煙して眠れない夜が来たとしても、それは禁煙が間違っているという意味ではない。体がニコチンのある状態から、ない状態へ戻ろうとしている途中なのだ。\n\n寝る前の一本がくれていたものは、眠りそのものではなく、眠る前の不安をごまかす短い手順だったのかもしれない。\n\nたばこをやめると、その手順が消える。すると夜が急に静かになる。眠る前の部屋に、疲れや考えごとがそのまま残る。そこで「吸えば眠れる」と思いたくなる。\n\nけれど、長い目で見ると、煙のない夜は体にとって余計な覚醒を減らす時間になる。\n\nたばこを吸わずに眠る夜は、最初は落ち着かない。\n\nそれでも朝起きた時、部屋に煙の匂いが残っていない。枕も、カーテンも、昨日の自分の息も、少しだけ軽い。その小さな違いが続いていくと、眠りは「一本のあとに来るもの」ではなく、「煙を挟まなくても来るもの」に戻っていく。\n\n参考にした海外リファレンス：Sleep Foundation “The Relationship Between Nicotine and Sleep”、CDC “Why Quitting Smoking Is Hard”",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-06T00:00:00Z",
+      "tags": [
+        "タバコ",
+        "禁煙",
+        "煙草",
+        "喫煙",
+        "禁煙外来"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Does sleep really get deeper when you quit?",
+          "summary": "What the bedtime cigarette gave you may not have been sleep, but a short routine for papering over the unease before it.",
+          "body": "The bedtime cigarette has a persuasive quality all its own.\n\nIt signals the end of the day. You dim the lights, put the phone down, breathe out by the window. Even knowing it's bad for you, those few minutes feel like a ritual for closing the day.\n\nBut is tobacco really on the side of your sleep?\n\nNicotine acts as a stimulant, pushing the body toward wakefulness. The Sleep Foundation explains that nicotine affects breathing, blood pressure and heart rate, and can interfere with sleep. Even if you feel settled before bed, something other than preparation for sleep may be happening inside.\n\nSleep right after quitting is a complicated business.\n\nSome people sleep soundly from day one; others find their sleep gets lighter. The CDC explains that sleep problems can appear as a withdrawal symptom when quitting. In other words, a sleepless night after quitting doesn't mean quitting was a mistake. The body is on its way back from a state with nicotine to one without.\n\nWhat the bedtime cigarette gave you may not have been sleep itself, but a short routine for papering over the unease that comes before it.\n\nWhen you quit, that routine disappears. The night goes suddenly quiet. Tiredness and unfinished thoughts stay in the room as they are. And there you want to believe that smoking would let you sleep.\n\nOver a longer span, though, a smokeless night is time with less unnecessary wakefulness for the body.\n\nThe first nights of sleeping without tobacco are restless.\n\nEven so, when you wake, the smell of smoke isn't in the room. The pillow, the curtains, your own breath from yesterday — all a little lighter. As those small differences accumulate, sleep stops being \"the thing that comes after a cigarette\" and goes back to being the thing that comes without one.\n\nOverseas references: Sleep Foundation \"The Relationship Between Nicotine and Sleep\", CDC \"Why Quitting Smoking Is Hard\"."
+        },
+        "es": {
+          "title": "¿De verdad se duerme mejor al dejar de fumar?",
+          "summary": "Lo que te daba el cigarrillo de antes de dormir quizá no fuera el sueño, sino un pequeño ritual para tapar la inquietud previa.",
+          "body": "El cigarrillo de antes de dormir tiene una elocuencia propia.\n\nEs la señal de que el día termina. Bajas la luz, dejas el móvil, sueltas el humo junto a la ventana. Aun sabiendo que hace daño, esos minutos se sienten como un ritual para cerrar la jornada.\n\nPero ¿está el tabaco de parte de tu sueño?\n\nLa nicotina actúa como estimulante y empuja al cuerpo hacia la vigilia. La Sleep Foundation explica que la nicotina afecta a la respiración, la tensión y el ritmo cardíaco, y puede interferir con el sueño. Aunque te sientas tranquilo antes de acostarte, dentro puede estar ocurriendo algo distinto a prepararse para dormir.\n\nEl sueño justo después de dejarlo es un asunto enredado.\n\nHay quien duerme profundamente desde el primer día y quien nota el sueño más ligero. Los CDC explican que los problemas de sueño pueden aparecer como síntoma de abstinencia. Es decir, una noche en vela tras dejarlo no significa que dejarlo sea un error: el cuerpo está volviendo de un estado con nicotina a uno sin ella.\n\nLo que te daba ese cigarrillo quizá no fuera el sueño en sí, sino un pequeño ritual para tapar la inquietud previa.\n\nAl dejarlo, ese ritual desaparece. La noche se vuelve de pronto silenciosa. El cansancio y los pensamientos pendientes se quedan en la habitación tal cual. Y ahí dan ganas de creer que fumando dormirías.\n\nA la larga, sin embargo, una noche sin humo es tiempo con menos vigilia innecesaria para el cuerpo.\n\nLas primeras noches durmiendo sin tabaco son inquietas.\n\nAun así, al despertar no hay olor a humo en la habitación. La almohada, las cortinas, tu propio aliento de ayer: todo algo más ligero. Cuando esas pequeñas diferencias se acumulan, el sueño deja de ser \"lo que viene después de un cigarrillo\" y vuelve a ser lo que llega sin él.\n\nReferencias internacionales: Sleep Foundation \"The Relationship Between Nicotine and Sleep\", CDC \"Why Quitting Smoking Is Hard\"."
+        },
+        "ko": {
+          "title": "금연하면, 잠은 정말 깊어지는가",
+          "summary": "자기 전의 한 대가 준 것은 잠 자체가 아니라, 잠들기 전의 불안을 얼버무리는 짧은 절차였는지도 모릅니다.",
+          "body": "자기 전의 한 대에는 독특한 설득력이 있다.\n\n하루가 끝났다는 신호가 된다. 방의 불을 낮추고, 스마트폰을 내려놓고, 창가에서 연기를 내뱉는다. 몸에 나쁘다는 것을 알면서도 그 몇 분만은 \"오늘을 닫는 의식\"처럼 느껴진다.\n\n하지만 담배는 잠의 편을 들고 있을까.\n\n니코틴은 자극 물질로 작용해 몸을 각성시키는 방향으로 움직인다. Sleep Foundation은 니코틴이 호흡, 혈압, 심박 등에 영향을 주어 수면을 방해할 수 있다고 설명한다. 자기 전에 진정된 것 같아도, 몸 안에서는 잠으로 향하는 준비와는 다른 반응이 일어나고 있을지 모른다.\n\n금연 직후의 수면은 조금 복잡하다.\n\n끊은 그날부터 푹 자는 사람도 있고, 반대로 잠이 얕아지는 사람도 있다. CDC는 금연 시의 금단 증상으로 수면 문제가 나타날 수 있다고 설명한다. 즉 금연하고 잠들지 못하는 밤이 와도, 그것이 금연이 잘못됐다는 뜻은 아니다. 몸이 니코틴이 있는 상태에서 없는 상태로 돌아가는 중인 것이다.\n\n자기 전의 한 대가 주던 것은 잠 그 자체가 아니라, 잠들기 전의 불안을 얼버무리는 짧은 절차였는지도 모른다.\n\n담배를 끊으면 그 절차가 사라진다. 그러면 밤이 갑자기 조용해진다. 잠들기 전의 방에 피로와 생각거리가 그대로 남는다. 거기서 \"피우면 잘 수 있다\"고 믿고 싶어진다.\n\n하지만 길게 보면 연기가 없는 밤은 몸에게 쓸데없는 각성을 줄이는 시간이 된다.\n\n담배 없이 잠드는 밤은 처음에는 안절부절못한다.\n\n그래도 아침에 일어났을 때 방에 연기 냄새가 남아 있지 않다. 베개도, 커튼도, 어제의 내 숨결도 조금은 가볍다. 그 작은 차이가 이어지면 잠은 \"한 대 뒤에 오는 것\"이 아니라 \"연기를 끼우지 않아도 오는 것\"으로 돌아간다.\n\n참고한 해외 자료: Sleep Foundation \"The Relationship Between Nicotine and Sleep\", CDC \"Why Quitting Smoking Is Hard\"."
+        }
+      }
+    },
+    {
+      "id": "n7ca71a4e8e2a",
+      "title": "禁煙すると、心臓は静かに楽になる",
+      "summary": "本人が一息ついたと思っている時間に、心臓は一息ついていないかもしれません。",
+      "category": "健康",
+      "emoji": "❤️‍🩹",
+      "imageURL": null,
+      "body": "心臓は文句を言わない。\n\n疲れていても、怒っていても、眠っていても、ただ動き続ける。だから人は、心臓にかかっている負担に気づきにくい。喫煙も同じだ。一本吸ったあと、胸の奥で何が起きているかは見えない。\n\nけれど、たばこは心臓に静かな負担をかける。\n\nWHOは、たばこ使用が心血管疾患の主要なリスク因子であると説明している。CDCも、禁煙によって心血管疾患のリスクが下がり、健康上の利益が時間とともに積み上がると示している。喫煙は肺だけの問題ではなく、血液、血管、心臓の問題でもある。\n\nたばこを吸う人は、よく「落ち着く」と言う。\n\nたしかに、一本吸った瞬間に気分が落ちることはある。仕事の区切りになる。怒りや不安が少し遠のく。喫煙所で息を吐くと、さっきまでの緊張が薄まったように感じる。\n\nでも、心臓にとってそれは本当に休憩なのだろうか。\n\n気持ちは落ち着いているのに、体は余計な処理をさせられている。血液は酸素を運ぶ条件を悪くされ、血管は刺激を受け、心臓はそれでも全身に血を送らなければならない。本人が「一息ついた」と思っている時間に、心臓は一息ついていないかもしれない。\n\n禁煙は、心臓に何か特別なプレゼントをすることではない。\n\nただ、余計な負担を一つ減らすことだ。American Cancer Societyは、禁煙後の時間経過に応じて心臓病や脳卒中などのリスクが下がっていくことを説明している。禁煙の効果は、劇的な爽快感としてではなく、見えない場所の負担軽減として始まる。\n\n吸わなかった一日は、心臓が派手に喜ぶ日ではない。\n\nただ、いつもより少し邪魔されずに働けた日だ。\n\nそれは、十分に大きい。\n\n参考にした海外リファレンス：WHO “Tobacco”、CDC “Benefits of Quitting Smoking”、American Cancer Society “Health Benefits of Quitting Smoking Over Time”。",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-04T00:00:00Z",
+      "tags": [
+        "負担",
+        "禁煙",
+        "心臓",
+        "血液",
+        "喫煙",
+        "禁煙外来",
+        "心血管疾患",
+        "減煙"
+      ],
+      "localizations": {
+        "en": {
+          "title": "When you quit, the heart quietly gets some relief",
+          "summary": "During the minutes you think you're taking a breather, your heart may not be taking one at all.",
+          "body": "The heart doesn't complain.\n\nTired, angry, asleep — it just keeps going. So people don't notice the load it carries. Tobacco is the same. After a cigarette, you can't see what happens deep in the chest.\n\nBut tobacco puts a quiet load on the heart.\n\nThe WHO describes tobacco use as a leading risk factor for cardiovascular disease. The CDC shows that quitting lowers cardiovascular risk and that the health benefits accumulate over time. Smoking isn't only a lung problem; it's a problem of blood, vessels and heart.\n\nPeople who smoke often say it calms them.\n\nIt's true that the moment you smoke one, the mood can drop a gear. It marks the end of a task. Anger or worry backs off a little. Breathing out in the smoking area, the tension of a minute ago seems thinner.\n\nBut is that really a break, as far as the heart is concerned?\n\nYour mind has settled while your body is made to do extra processing. The blood has worse conditions for carrying oxygen, the vessels take an irritant, and the heart still has to push blood to the whole body. During the minutes you think you're taking a breather, your heart may not be taking one.\n\nQuitting isn't about giving your heart some special present.\n\nIt's about removing one unnecessary load. The American Cancer Society explains that the risk of heart disease and stroke falls as time passes after quitting. The effect of quitting begins not as a dramatic rush but as relief of a burden you cannot see.\n\nA day you didn't smoke isn't a day the heart celebrates loudly.\n\nIt's a day it got to work with a little less interference than usual.\n\nThat is plenty.\n\nOverseas references: WHO \"Tobacco\", CDC \"Benefits of Quitting Smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\"."
+        },
+        "es": {
+          "title": "Al dejar de fumar, el corazón se alivia en silencio",
+          "summary": "En esos minutos en los que crees estar descansando, puede que tu corazón no esté descansando nada.",
+          "body": "El corazón no protesta.\n\nCansado, enfadado o dormido, sigue latiendo. Por eso no notamos la carga que soporta. Con el tabaco pasa igual: tras un cigarrillo no se ve lo que ocurre en el fondo del pecho.\n\nPero el tabaco le pone al corazón una carga silenciosa.\n\nLa OMS describe el consumo de tabaco como un factor de riesgo principal de enfermedad cardiovascular. Los CDC muestran que dejarlo reduce ese riesgo y que los beneficios se acumulan con el tiempo. Fumar no es solo un problema de pulmones: es un problema de sangre, vasos y corazón.\n\nQuien fuma suele decir que le calma.\n\nEs cierto que en el momento de fumar el ánimo baja una marcha. Marca el final de una tarea. El enfado o la inquietud se alejan un poco. Al soltar el aire en la zona de fumadores, la tensión de hace un minuto parece más fina.\n\nPero ¿es eso realmente un descanso para el corazón?\n\nTu mente se ha calmado mientras tu cuerpo hace un trabajo de más. La sangre transporta oxígeno en peores condiciones, los vasos reciben un irritante y el corazón igualmente debe empujar la sangre a todo el cuerpo. En esos minutos en los que crees estar descansando, puede que tu corazón no descanse.\n\nDejar de fumar no es regalarle nada especial al corazón.\n\nEs quitarle una carga innecesaria. La American Cancer Society explica que el riesgo de enfermedad cardíaca y de ictus baja con el tiempo tras dejarlo. El efecto no empieza como una euforia, sino como el alivio de un peso que no se ve.\n\nUn día sin fumar no es un día en el que el corazón celebre a lo grande.\n\nEs un día en el que pudo trabajar con algo menos de estorbo.\n\nCon eso basta.\n\nReferencias internacionales: OMS \"Tobacco\", CDC \"Benefits of Quitting Smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\"."
+        },
+        "ko": {
+          "title": "금연하면, 심장은 조용히 편해진다",
+          "summary": "본인이 한숨 돌렸다고 여기는 시간에, 심장은 한숨 돌리지 못하고 있을지도 모릅니다.",
+          "body": "심장은 불평하지 않는다.\n\n지쳐 있어도, 화가 나 있어도, 잠들어 있어도 그저 계속 움직인다. 그래서 사람은 심장에 걸리는 부담을 알아채기 어렵다. 흡연도 마찬가지다. 한 대 피운 뒤 가슴속에서 무슨 일이 일어나는지는 보이지 않는다.\n\n하지만 담배는 심장에 조용한 부담을 준다.\n\nWHO는 담배 사용이 심혈관 질환의 주요 위험 요인이라고 설명한다. CDC도 금연으로 심혈관 질환 위험이 낮아지고 건강상의 이익이 시간과 함께 쌓인다고 밝힌다. 흡연은 폐만의 문제가 아니라 혈액과 혈관, 심장의 문제이기도 하다.\n\n담배를 피우는 사람은 흔히 \"진정된다\"고 말한다.\n\n확실히 한 대 피운 순간 기분이 가라앉기도 한다. 일의 매듭이 된다. 분노나 불안이 조금 멀어진다. 흡연 구역에서 숨을 내쉬면 조금 전까지의 긴장이 옅어진 것처럼 느껴진다.\n\n하지만 심장에게 그것은 정말 휴식일까.\n\n마음은 진정되어 있는데 몸은 쓸데없는 처리를 떠맡고 있다. 혈액은 산소를 나르는 조건이 나빠지고, 혈관은 자극을 받으며, 심장은 그래도 온몸으로 피를 보내야 한다. 본인이 \"한숨 돌렸다\"고 여기는 시간에 심장은 한숨 돌리지 못하고 있을지도 모른다.\n\n금연은 심장에 특별한 선물을 하는 일이 아니다.\n\n다만 쓸데없는 부담을 하나 줄이는 일이다. American Cancer Society는 금연 후 시간이 지남에 따라 심장병이나 뇌졸중의 위험이 내려간다고 설명한다. 금연의 효과는 극적인 상쾌함이 아니라, 보이지 않는 곳의 부담이 줄어드는 형태로 시작된다.\n\n피우지 않은 하루는 심장이 요란하게 기뻐하는 날이 아니다.\n\n다만 평소보다 조금 덜 방해받으며 일할 수 있었던 날이다.\n\n그것으로 충분히 크다.\n\n참고한 해외 자료: WHO \"Tobacco\", CDC \"Benefits of Quitting Smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\"."
+        }
+      }
+    },
+    {
+      "id": "ne7f1c5f42c2f",
+      "title": "息切れしやすい体は、いつから戻り始めるのか",
+      "summary": "階段の途中で止まるのを年齢のせいにする前に。呼吸が戻る速さは人によって違います。",
+      "category": "健康",
+      "emoji": "🪜",
+      "imageURL": null,
+      "body": "駅の階段の途中で、一度だけ足が止まる。\n\n誰かに見られているわけではない。後ろの人に迷惑をかけるほどでもない。ただ、息が少し足りない。胸の奥が重く、ふくらはぎより先に呼吸が嫌になる。\n\nその時、多くの人は年齢のせいにする。\n\n運動不足もある。寝不足もある。仕事の疲れもある。もちろん、それらも関係しているかもしれない。けれど、たばこを吸っているなら、呼吸のしづらさから煙を外して考えることはできない。\n\nCDCは、禁煙によって呼吸器症状が改善し、肺機能の低下を遅らせることがあると説明している。また、喘息がある人では肺機能を改善し、症状を減らし、治療結果を改善する可能性があるとも示している。\n\nNHSも、禁煙後には循環が改善し、心臓や筋肉へ血液がよりよく送られるようになると説明している。体が階段や坂道に向き合う時、肺だけでなく、血液や筋肉も関係している。\n\n息切れは、急に治るものではない。\n\n長く吸ってきた人ほど、体が戻るには時間がかかる。数日で違いを感じる人もいれば、何週間も実感が薄い人もいる。だから「禁煙したのに息が楽にならない」と思う日があっても、それだけで意味がないとは言えない。\n\nたばこを吸わない時間は、肺に新しい煙を入れない時間だ。\n\nその間、体は今ある条件で仕事を続ける。肺は空気を取り込み、血液は酸素を運び、心臓はそれを全身へ送る。劇的な爽快感がなくても、少なくとも煙という邪魔は増えていない。\n\n階段の途中で止まった時、自分を責める必要はない。\n\nただ、そこで一本吸えば、また同じ体に煙を足すことになる。吸わずに帰れば、その日は体に少しだけ時間を渡せる。呼吸が戻る速さは人によって違う。それでも、禁煙は息をする体にとって、もっとも基本的な協力になる。\n\n参考にした海外リファレンス：CDC “Benefits of Quitting Smoking”、NHS “What could happen when you quit smoking”",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-03T00:00:00Z",
+      "tags": [
+        "禁煙",
+        "喫煙",
+        "禁煙外来",
+        "減煙"
+      ],
+      "localizations": {
+        "en": {
+          "title": "When does a body that runs out of breath start coming back?",
+          "summary": "Before blaming your age for stopping halfway up the stairs. How fast breathing returns differs from person to person.",
+          "body": "Halfway up the station stairs, you stop once.\n\nNobody is watching. You aren't holding anyone up. It's just that there isn't quite enough air. Your chest feels heavy, and your breathing gives out before your calves do.\n\nMost people blame their age.\n\nThere's the lack of exercise. The lack of sleep. The tiredness from work. All of that may play a part. But if you smoke, you can't take the smoke out of the equation when thinking about why breathing is hard.\n\nThe CDC explains that quitting can improve respiratory symptoms and slow the decline of lung function. It also notes that for people with asthma, quitting may improve lung function, reduce symptoms and improve treatment outcomes.\n\nThe NHS likewise explains that circulation improves after quitting, so blood reaches the heart and muscles better. When the body faces stairs or a hill, it isn't only the lungs involved — the blood and the muscles are too.\n\nBreathlessness doesn't clear up all at once.\n\nThe longer you smoked, the longer the body takes to come back. Some people feel a difference in days; for others the feeling stays faint for weeks. So if there are days when you think \"I quit and breathing still isn't easier,\" that alone doesn't mean it was pointless.\n\nTime spent not smoking is time you don't put new smoke into the lungs.\n\nDuring it, the body carries on working with the conditions it has. The lungs take in air, the blood carries oxygen, the heart sends it around. Even without a dramatic lift, at least the obstacle called smoke isn't increasing.\n\nWhen you stop halfway up the stairs, there's no need to blame yourself.\n\nBut if you smoke one there, you add smoke to that same body again. If you go home without one, you hand your body a little time that day. How quickly breathing returns differs from person to person. Even so, quitting is the most basic form of cooperation you can offer a body that breathes.\n\nOverseas references: CDC \"Benefits of Quitting Smoking\", NHS \"What could happen when you quit smoking\"."
+        },
+        "es": {
+          "title": "¿Cuándo empieza a recuperarse un cuerpo al que le falta el aire?",
+          "summary": "Antes de culpar a la edad por pararte a mitad de la escalera. La rapidez con que vuelve la respiración varía según la persona.",
+          "body": "A mitad de las escaleras de la estación, te paras una vez.\n\nNadie te mira. No estorbas a quien viene detrás. Simplemente, no hay aire suficiente. El pecho pesa y la respiración se rinde antes que las pantorrillas.\n\nCasi todo el mundo le echa la culpa a la edad.\n\nEstá el sedentarismo. La falta de sueño. El cansancio del trabajo. Todo eso puede influir. Pero si fumas, no puedes sacar el humo de la ecuación al pensar por qué cuesta respirar.\n\nLos CDC explican que dejar de fumar puede mejorar los síntomas respiratorios y frenar el deterioro de la función pulmonar. También señalan que, en personas con asma, dejarlo puede mejorar la función pulmonar, reducir los síntomas y mejorar los resultados del tratamiento.\n\nEl NHS explica igualmente que tras dejarlo mejora la circulación, de modo que la sangre llega mejor al corazón y a los músculos. Cuando el cuerpo afronta escaleras o una cuesta, no solo intervienen los pulmones: también la sangre y los músculos.\n\nLa falta de aire no se arregla de golpe.\n\nCuanto más tiempo fumaste, más tarda el cuerpo en volver. Hay quien nota la diferencia en días y quien la percibe apenas durante semanas. Así que, si algún día piensas \"lo he dejado y sigo sin respirar mejor\", eso por sí solo no significa que no sirva de nada.\n\nEl tiempo sin fumar es tiempo en el que no metes humo nuevo en los pulmones.\n\nMientras tanto, el cuerpo sigue trabajando con las condiciones que tiene. Los pulmones toman aire, la sangre lleva oxígeno, el corazón lo reparte. Aunque no haya una sensación espectacular, al menos el estorbo llamado humo no aumenta.\n\nCuando te paras a mitad de la escalera, no hace falta culparte.\n\nPero si fumas uno ahí, vuelves a añadir humo a ese mismo cuerpo. Si vuelves a casa sin él, ese día le das a tu cuerpo algo de tiempo. La rapidez con que vuelve la respiración varía. Aun así, dejar de fumar es la forma más básica de cooperar con un cuerpo que respira.\n\nReferencias internacionales: CDC \"Benefits of Quitting Smoking\", NHS \"What could happen when you quit smoking\"."
+        },
+        "ko": {
+          "title": "숨이 차기 쉬운 몸은, 언제부터 돌아오기 시작하는가",
+          "summary": "계단 중간에서 멈추는 것을 나이 탓으로 돌리기 전에. 호흡이 돌아오는 속도는 사람마다 다릅니다.",
+          "body": "역 계단 중간에서 한 번 발이 멈춘다.\n\n누가 보고 있는 것도 아니다. 뒷사람에게 폐를 끼칠 정도도 아니다. 다만 숨이 조금 모자란다. 가슴속이 무겁고, 종아리보다 먼저 호흡이 싫어진다.\n\n그때 많은 사람은 나이 탓을 한다.\n\n운동 부족도 있다. 수면 부족도 있다. 일의 피로도 있다. 물론 그것들도 관계가 있을지 모른다. 하지만 담배를 피우고 있다면, 호흡의 답답함에서 연기를 빼고 생각할 수는 없다.\n\nCDC는 금연으로 호흡기 증상이 개선되고 폐 기능 저하를 늦출 수 있다고 설명한다. 또한 천식이 있는 사람에게는 폐 기능을 개선하고 증상을 줄이며 치료 결과를 개선할 수 있다고도 밝힌다.\n\nNHS도 금연 후에는 순환이 개선되어 심장과 근육으로 혈액이 더 잘 전달된다고 설명한다. 몸이 계단이나 언덕을 마주할 때는 폐뿐 아니라 혈액과 근육도 함께 관여한다.\n\n숨참은 갑자기 낫는 것이 아니다.\n\n오래 피워온 사람일수록 몸이 돌아오는 데 시간이 걸린다. 며칠 만에 차이를 느끼는 사람도 있고, 몇 주가 지나도 실감이 옅은 사람도 있다. 그러니 \"금연했는데 숨이 편해지지 않는다\"고 느끼는 날이 있어도, 그것만으로 의미가 없다고는 할 수 없다.\n\n담배를 피우지 않는 시간은 폐에 새로운 연기를 들이지 않는 시간이다.\n\n그동안 몸은 지금의 조건으로 일을 이어간다. 폐는 공기를 들이고, 혈액은 산소를 나르고, 심장은 그것을 온몸으로 보낸다. 극적인 상쾌함이 없어도, 적어도 연기라는 방해는 늘지 않는다.\n\n계단 중간에서 멈췄을 때 자신을 탓할 필요는 없다.\n\n다만 거기서 한 대 피우면 같은 몸에 또 연기를 더하게 된다. 피우지 않고 돌아가면 그날은 몸에 조금 시간을 건넬 수 있다. 호흡이 돌아오는 속도는 사람마다 다르다. 그래도 금연은 숨 쉬는 몸에게 가장 기본적인 협력이 된다.\n\n참고한 해외 자료: CDC \"Benefits of Quitting Smoking\", NHS \"What could happen when you quit smoking\"."
+        }
+      }
+    },
+    {
+      "id": "n5704512a262d",
+      "title": "「ストレス解消の一本」は、本当にストレスを減らしているのか",
+      "summary": "たばこがストレスを消しているのか、たばこが作った落ち着かなさを埋めているだけなのか。",
+      "category": "健康",
+      "emoji": "🌀",
+      "imageURL": null,
+      "body": "仕事で嫌なことがあった帰り道、コンビニの前で足が止まる。\n\n吸えば少し落ち着く気がする。頭の中で鳴っている言葉が遠くなり、胸のざわつきが少し引く。煙を吐くと、自分の中に溜まっていたものまで外へ出ていったように見える。\n\nだから、たばこはストレス解消だと思われやすい。\n\nけれどNHSは、この感覚に対してかなりはっきりした説明をしている。喫煙はストレスを和らげているように感じられるが、実際にはニコチン切れによる不快感を一時的に満たしているだけの場合がある。さらに、喫煙は長期的には不安や気分の落ち込みを悪化させる循環につながることがある。\n\nこれは少し嫌な話だ。\n\nたばこがストレスを消しているのではなく、たばこによって生まれた落ち着かなさを、次のたばこで埋めているだけだとしたら。本人は助けてもらっているつもりで、実は同じ場所に戻されているだけかもしれない。\n\nもちろん、吸った瞬間に楽になる感覚を否定する必要はない。\n\nその感覚は本物だ。問題は、その楽さがどこから来ているかだ。仕事の悩みが解決したわけではない。人間関係がよくなったわけでもない。体の疲れが消えたわけでもない。ただ、ニコチンを欲しがっていた体が、いったん黙る。\n\nNHSは、禁煙によって数週間以内に不安、抑うつ、ストレスの改善が見られることがあり、禁煙はメンタルヘルスにもよい影響を与え得ると説明している。\n\n禁煙初期は、むしろストレスが増えたように感じるかもしれない。\n\nそれは、これまで煙でぼかしていた不快感がそのまま見えるからだ。けれど、その時間を越えていくと、「吸わないと落ち着かない」という状態そのものが少しずつ弱まっていく。\n\nストレスがあるから吸う。\n\nそう思っていた一本が、実はストレスの輪を閉じる鍵になっていたのだとしたら。禁煙は、その鍵を手放すことでもある。\n\n参考にした海外リファレンス：NHS “The truth about smoking, stress and mental health”、NHS “Stopping smoking for your mental health”",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-09-02T00:00:00Z",
+      "tags": [
+        "ストレス",
+        "タバコ",
+        "禁煙",
+        "煙草",
+        "禁煙外来",
+        "減煙"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Does the \"stress-relief cigarette\" actually reduce stress?",
+          "summary": "Is tobacco removing stress, or just filling the restlessness that tobacco itself created?",
+          "body": "On the way home after a bad day at work, you stop outside the convenience store.\n\nSmoking one feels like it would settle things. The words going round your head recede a little; the churn in your chest eases. As you breathe out, it looks as though what had built up inside you went out with the smoke.\n\nSo tobacco gets treated as stress relief.\n\nThe NHS is quite blunt about this feeling. Smoking can feel like it eases stress, when in fact it may simply be satisfying, for a moment, the discomfort of nicotine withdrawal. It also explains that smoking can feed a cycle that worsens anxiety and low mood over the long run.\n\nThat's an unpleasant thing to hear.\n\nIf tobacco isn't removing stress, but merely filling the restlessness tobacco created with the next cigarette, then the person believes they're being helped while actually being returned to the same place.\n\nNone of that requires denying the relief you feel.\n\nThat feeling is real. The question is where the relief comes from. The problem at work hasn't been solved. The relationship hasn't improved. The tiredness hasn't gone. What has happened is that a body craving nicotine has gone quiet for a while.\n\nThe NHS explains that improvements in anxiety, depression and stress can appear within weeks of quitting, and that quitting can be good for mental health.\n\nEarly on, quitting may feel like more stress, not less.\n\nThat's because the discomfort you'd been blurring with smoke is now visible as it is. But as you get through that stretch, the state of \"not being able to settle without a cigarette\" itself weakens.\n\nI smoke because I'm stressed.\n\nIf that one cigarette was in fact the key that closed the loop of stress, then quitting is also letting go of the key.\n\nOverseas references: NHS \"The truth about smoking, stress and mental health\", NHS \"Stopping smoking for your mental health\"."
+        },
+        "es": {
+          "title": "¿El \"cigarrillo antiestrés\" reduce de verdad el estrés?",
+          "summary": "¿El tabaco quita el estrés o solo rellena la inquietud que el propio tabaco ha creado?",
+          "body": "De camino a casa tras un mal día, te paras delante de la tienda.\n\nFumar uno parece que lo va a calmar todo. Las palabras que te dan vueltas se alejan un poco; el nudo del pecho afloja. Al soltar el humo, parece que lo acumulado dentro se fue con él.\n\nPor eso el tabaco pasa por ser un antiestrés.\n\nEl NHS es bastante rotundo sobre esa sensación. Fumar puede parecer que alivia el estrés cuando, en realidad, quizá solo esté satisfaciendo un momento la incomodidad de la abstinencia de nicotina. También explica que fumar puede alimentar un círculo que empeora la ansiedad y el ánimo bajo a largo plazo.\n\nEs una idea incómoda.\n\nSi el tabaco no quita el estrés, sino que rellena con el siguiente cigarrillo la inquietud que él mismo creó, la persona cree que la están ayudando mientras la devuelven al mismo punto.\n\nNada de esto exige negar el alivio que sientes.\n\nEsa sensación es real. La pregunta es de dónde viene. El problema del trabajo no se ha resuelto. La relación no ha mejorado. El cansancio no se ha ido. Lo que ha pasado es que un cuerpo que pedía nicotina se ha callado un rato.\n\nEl NHS explica que en unas semanas tras dejarlo pueden verse mejoras en ansiedad, depresión y estrés, y que dejar de fumar puede ser bueno para la salud mental.\n\nAl principio, dejarlo puede sentirse como más estrés, no menos.\n\nEs porque la incomodidad que difuminabas con humo ahora se ve tal cual. Pero al atravesar ese tramo, el propio estado de \"no poder calmarme sin un cigarrillo\" se debilita.\n\nFumo porque estoy estresado.\n\nSi ese cigarrillo era en realidad la llave que cerraba el círculo del estrés, dejarlo también es soltar la llave.\n\nReferencias internacionales: NHS \"The truth about smoking, stress and mental health\", NHS \"Stopping smoking for your mental health\"."
+        },
+        "ko": {
+          "title": "\"스트레스 해소의 한 대\"는 정말 스트레스를 줄이고 있을까",
+          "summary": "담배가 스트레스를 없애는 걸까요, 담배가 만든 안절부절을 메우고 있을 뿐일까요.",
+          "body": "일에서 언짢은 일이 있었던 귀갓길, 편의점 앞에서 발이 멈춘다.\n\n피우면 조금 진정될 것 같다. 머릿속에서 울리던 말이 멀어지고, 가슴의 술렁임이 조금 가라앉는다. 연기를 내뱉으면 안에 쌓여 있던 것까지 밖으로 나간 것처럼 보인다.\n\n그래서 담배는 스트레스 해소로 여겨지기 쉽다.\n\n하지만 NHS는 이 감각에 대해 꽤 분명하게 설명한다. 흡연은 스트레스를 덜어주는 것처럼 느껴지지만, 실제로는 니코틴 금단으로 인한 불쾌함을 일시적으로 채우고 있을 뿐인 경우가 있다. 나아가 흡연은 장기적으로 불안이나 기분 저하를 악화시키는 순환으로 이어질 수 있다.\n\n이것은 조금 언짢은 이야기다.\n\n담배가 스트레스를 없애는 것이 아니라, 담배가 만들어낸 안절부절을 다음 담배로 메우고 있을 뿐이라면. 본인은 도움을 받고 있다고 여기지만 실은 같은 자리로 되돌려지고 있을 뿐인지도 모른다.\n\n물론 피운 순간 편해지는 감각을 부정할 필요는 없다.\n\n그 감각은 진짜다. 문제는 그 편안함이 어디서 오는지다. 일의 고민이 해결된 것도 아니다. 인간관계가 나아진 것도 아니다. 몸의 피로가 사라진 것도 아니다. 다만 니코틴을 원하던 몸이 잠시 잠잠해진다.\n\nNHS는 금연으로 몇 주 안에 불안, 우울, 스트레스의 개선이 나타날 수 있으며, 금연이 정신 건강에도 좋은 영향을 줄 수 있다고 설명한다.\n\n금연 초기에는 오히려 스트레스가 늘어난 것처럼 느껴질지도 모른다.\n\n그것은 지금까지 연기로 흐려 놓았던 불쾌함이 그대로 보이기 때문이다. 하지만 그 시간을 넘어가면 \"피우지 않으면 진정되지 않는\" 상태 자체가 조금씩 약해진다.\n\n스트레스가 있으니까 피운다.\n\n그렇게 여겼던 한 대가 실은 스트레스의 고리를 닫는 열쇠였다면. 금연은 그 열쇠를 놓는 일이기도 하다.\n\n참고한 해외 자료: NHS \"The truth about smoking, stress and mental health\", NHS \"Stopping smoking for your mental health\"."
+        }
+      }
+    },
+    {
+      "id": "na28423650eb8",
+      "title": "長く吸っていた人ほど、禁煙の意味は大きい",
+      "summary": "「今さら」は時々やさしい逃げ道になります。長く吸ってきた人ほど、禁煙は重い意味を持ちます。",
+      "category": "健康",
+      "emoji": "⏳",
+      "imageURL": null,
+      "body": "長く吸っている人ほど、「今さら」という言葉を持っている。\n\nその言葉は、諦めに見えるけれど、少し違う気もする。どこかでやめた方がいいと分かっているからこそ、遅すぎる理由を先に用意してしまう。何十年も吸ってきた体が、今さら禁煙したくらいで変わるのか。病院で何か言われる前に、自分で結論を出してしまう。\n\nけれど、海外の公的機関はその結論とは違うことを言っている。\n\nWHOは、すでに喫煙に関連する健康問題を抱えている人でも禁煙の利益があると説明している。30歳、40歳、50歳、60歳で禁煙した場合にも、平均余命の面で利益があることを示している。禁煙は若い人だけのものではない。\n\nCDCも、禁煙は心血管疾患、COPD、がんなど多くの健康リスクを減らし、喫煙している人が健康のために取れる最も重要な行動の一つだと説明している。\n\n長く吸ってきた人の禁煙には、若い頃の禁煙とは違う重みがある。\n\nたばこは、生活の中に深く入り込んでいる。朝起きた時、食後、仕事の区切り、車の中、酒の席、誰かを待つ時間。何十年も続いた習慣は、ただの癖ではない。生活の家具のようになっている。\n\nだから、長く吸ってきた人が禁煙するのは、一本の煙草をやめるだけでは済まない。\n\n時間の使い方を変えることになる。休憩の意味を変えることになる。自分の年齢や体と向き合うことにもなる。簡単な話ではない。\n\nそれでも、意味はある。\n\nむしろ長く吸っていた人ほど、禁煙によって「これ以上増やさないもの」が多い。これ以上、肺に煙を入れない。これ以上、血管に余計な負担をかけない。これ以上、家族に煙の匂いを残さない。取り戻すものだけではなく、ここから先に失わずに済むものがある。\n\n「今さら」という言葉は、時々やさしい逃げ道になる。\n\nでも、本当に今さらなのだろうか。\n\n今日吸わなかった一本は、過去の何十年を消さない。けれど、明日の体に煙を足さない。来月の心臓に余計な仕事を増やさない。来年の自分に、少しだけ別の可能性を残す。\n\n長く吸ってきた人ほど、禁煙は遅すぎるどころか、重い意味を持つ。\n\nたばこをやめるのに、過去の本数を数え直す必要はない。\n\n今日から先の一本を、買わないところから始まる。\n\n参考にした海外リファレンス：WHO “Tobacco: Health benefits of smoking cessation”、CDC “Benefits of Quitting Smoking”",
+      "readingMinutes": 3,
+      "isPremium": true,
+      "publishedAt": "2026-09-01T00:00:00Z",
+      "tags": [
+        "時間",
+        "意味",
+        "タバコ",
+        "負担",
+        "禁煙",
+        "煙草",
+        "禁煙外来"
+      ],
+      "localizations": {
+        "en": {
+          "title": "The longer you've smoked, the more quitting means",
+          "summary": "\"It's too late now\" is sometimes a kind escape route. The longer you smoked, the more quitting means.",
+          "body": "People who have smoked for decades carry the phrase \"it's too late now.\"\n\nIt looks like resignation, but I think it's something slightly different. Precisely because some part of you knows you'd be better off stopping, you prepare the reason it's too late in advance. Can a body that smoked for thirty years really change if I quit at this point? You reach your own verdict before a doctor gets the chance to.\n\nThe public health bodies abroad reach a different one.\n\nThe WHO explains that there is benefit in quitting even for people who already have a smoking-related health problem. It shows a gain in life expectancy for people who quit at 30, 40, 50 and 60. Quitting isn't only for the young.\n\nThe CDC likewise explains that quitting reduces the risk of cardiovascular disease, COPD, cancer and much else, and that it is one of the most important actions a person who smokes can take for their health.\n\nQuitting after decades carries a different weight than quitting young.\n\nTobacco is woven deep into a life. First thing in the morning, after meals, at the break between tasks, in the car, at the bar, while waiting for someone. A habit of thirty years isn't a quirk. It's become furniture.\n\nSo when someone who has smoked for decades quits, it isn't only a cigarette that stops.\n\nThe use of time changes. The meaning of a break changes. It also means facing your own age and body. None of that is simple.\n\nEven so, it means something.\n\nIf anything, the longer you smoked, the more there is that you keep from accumulating. No more smoke into the lungs. No more unnecessary load on the vessels. No more smell left on the family. It isn't only what you get back — there is what you no longer have to lose from here on.\n\n\"It's too late now\" is sometimes a kind escape route.\n\nBut is it really too late?\n\nThe cigarette you didn't smoke today doesn't erase the past decades. But it doesn't add smoke to tomorrow's body. It doesn't give next month's heart more work. It leaves next year's version of you a slightly different set of options.\n\nFor someone who has smoked a long time, quitting isn't too late — it's heavy with meaning.\n\nTo quit, you don't need to count up how many you've smoked.\n\nIt begins with not buying the next one.\n\nOverseas references: WHO \"Tobacco: Health benefits of smoking cessation\", CDC \"Benefits of Quitting Smoking\"."
+        },
+        "es": {
+          "title": "Cuanto más tiempo has fumado, más significa dejarlo",
+          "summary": "\"Ya es tarde\" a veces es una salida amable. Cuanto más tiempo has fumado, más significa dejarlo.",
+          "body": "Quien lleva décadas fumando carga con la frase \"ya es tarde\".\n\nParece resignación, pero creo que es algo distinto. Justo porque una parte de ti sabe que estarías mejor sin fumar, preparas de antemano el motivo por el que ya es tarde. ¿De verdad va a cambiar un cuerpo que lleva treinta años fumando si lo dejo ahora? Dictas tu propio veredicto antes de que un médico tenga ocasión.\n\nLos organismos de salud pública dictan otro distinto.\n\nLa OMS explica que dejarlo aporta beneficios incluso a quien ya tiene un problema de salud relacionado con el tabaco. Muestra una ganancia en esperanza de vida para quienes lo dejan a los 30, 40, 50 y 60. Dejar de fumar no es solo cosa de jóvenes.\n\nLos CDC explican igualmente que dejarlo reduce el riesgo de enfermedad cardiovascular, EPOC y cáncer, y que es una de las acciones más importantes que puede tomar por su salud alguien que fuma.\n\nDejarlo tras décadas tiene un peso distinto que dejarlo de joven.\n\nEl tabaco está tejido en lo hondo de una vida. Al levantarse, después de comer, en la pausa entre tareas, en el coche, en el bar, esperando a alguien. Un hábito de treinta años no es una manía: se ha convertido en mobiliario.\n\nPor eso, cuando alguien que lleva décadas fumando lo deja, no se detiene solo un cigarrillo.\n\nCambia el uso del tiempo. Cambia el significado de una pausa. También implica mirar de frente tu edad y tu cuerpo. Nada de eso es sencillo.\n\nAun así, significa algo.\n\nMás bien, cuanto más tiempo has fumado, más cosas dejas de acumular. No más humo en los pulmones. No más carga innecesaria en los vasos. No más olor sobre tu familia. No se trata solo de lo que recuperas: está lo que ya no tendrás que perder de aquí en adelante.\n\n\"Ya es tarde\" a veces es una salida amable.\n\nPero ¿de verdad es tarde?\n\nEl cigarrillo que hoy no fumaste no borra las décadas pasadas. Pero no añade humo al cuerpo de mañana. No le da más trabajo al corazón del mes que viene. Le deja a tu versión del año que viene un abanico de opciones algo distinto.\n\nPara quien lleva mucho tiempo fumando, dejarlo no llega tarde: llega cargado de sentido.\n\nPara dejarlo no hace falta recontar cuántos has fumado.\n\nEmpieza por no comprar el siguiente.\n\nReferencias internacionales: OMS \"Tobacco: Health benefits of smoking cessation\", CDC \"Benefits of Quitting Smoking\"."
+        },
+        "ko": {
+          "title": "오래 피운 사람일수록, 금연의 의미는 크다",
+          "summary": "\"이제 와서\"는 때때로 다정한 도피처가 됩니다. 오래 피운 사람일수록 금연은 무거운 의미를 가집니다.",
+          "body": "오래 피운 사람일수록 \"이제 와서\"라는 말을 지니고 있다.\n\n그 말은 체념처럼 보이지만 조금 다른 것 같기도 하다. 어딘가에서 끊는 편이 낫다는 것을 알기에, 늦었다는 이유를 먼저 준비해 버린다. 수십 년 피워온 몸이 이제 와서 금연한다고 달라질까. 병원에서 무슨 말을 듣기 전에 스스로 결론을 내려 버린다.\n\n하지만 해외의 공적 기관은 그 결론과 다른 이야기를 한다.\n\nWHO는 이미 흡연과 관련된 건강 문제를 안고 있는 사람에게도 금연의 이익이 있다고 설명한다. 30세, 40세, 50세, 60세에 금연한 경우에도 기대여명 면에서 이익이 있음을 보여준다. 금연은 젊은 사람만의 것이 아니다.\n\nCDC도 금연이 심혈관 질환, COPD, 암 등 많은 건강 위험을 줄이며, 흡연하는 사람이 건강을 위해 할 수 있는 가장 중요한 행동 중 하나라고 설명한다.\n\n오래 피워온 사람의 금연에는 젊은 시절의 금연과는 다른 무게가 있다.\n\n담배는 생활 속 깊숙이 들어와 있다. 아침에 일어났을 때, 식후, 일의 매듭, 차 안, 술자리, 누군가를 기다리는 시간. 수십 년 이어진 습관은 단순한 버릇이 아니다. 생활의 가구처럼 되어 있다.\n\n그래서 오래 피워온 사람이 금연하는 것은 한 대의 담배를 끊는 것으로 끝나지 않는다.\n\n시간의 쓰임이 달라진다. 휴식의 의미가 달라진다. 자기 나이와 몸을 마주하는 일이기도 하다. 간단한 이야기가 아니다.\n\n그래도 의미는 있다.\n\n오히려 오래 피운 사람일수록 금연으로 \"더는 늘리지 않는 것\"이 많다. 더는 폐에 연기를 들이지 않는다. 더는 혈관에 쓸데없는 부담을 주지 않는다. 더는 가족에게 연기 냄새를 남기지 않는다. 되찾는 것만이 아니라, 앞으로 잃지 않아도 되는 것이 있다.\n\n\"이제 와서\"라는 말은 때때로 다정한 도피처가 된다.\n\n하지만 정말로 늦은 걸까.\n\n오늘 피우지 않은 한 대는 지난 수십 년을 지우지 않는다. 그래도 내일의 몸에 연기를 더하지 않는다. 다음 달의 심장에 쓸데없는 일을 늘리지 않는다. 내년의 자신에게 조금 다른 가능성을 남긴다.\n\n오래 피워온 사람일수록 금연은 너무 늦기는커녕 무거운 의미를 가진다.\n\n담배를 끊는 데 과거의 개비 수를 다시 셀 필요는 없다.\n\n오늘부터의 한 대를 사지 않는 데서 시작된다.\n\n참고한 해외 자료: WHO \"Tobacco: Health benefits of smoking cessation\", CDC \"Benefits of Quitting Smoking\"."
+        }
+      }
+    },
+    {
+      "id": "n447d408be5f3",
+      "title": "たばこは運動能力をどこで邪魔しているのか",
+      "summary": "体力がないと思っていた体は、力を出す前に煙の処理をさせられているのかもしれません。",
+      "category": "健康",
+      "emoji": "🏃",
+      "imageURL": null,
+      "body": "運動が苦手な人は、自分の体力を低く見積もりやすい。\n\n駅まで少し走っただけで息が上がる。坂道で会話が途切れる。ジムに行っても、最初の数分で胸の奥が重くなる。そういう時、人は「運動不足だから」と思う。\n\nそれは間違いではない。\n\nただ、喫煙しているなら、そこには煙の影響も混じっている。\n\nCDCは、禁煙によって呼吸器症状が改善し、肺機能の低下を遅らせる可能性があると説明している。また、禁煙は血液中の一酸化炭素を下げることにもつながる。たばこの煙に含まれる一酸化炭素は、血液が酸素を運ぶ働きを邪魔する。つまり、喫煙は運動中の「酸素を運ぶ仕事」に余計な負担をかける。\n\n運動能力というと、筋肉の話に聞こえる。\n\nでも実際には、呼吸、心臓、血管、血液が一緒に働いている。階段を上がる時、脚だけが頑張っているわけではない。肺が空気を取り込み、心臓が血を送り、血液が酸素を運び、筋肉がそれを使う。\n\nたばこは、その流れのいくつもの場所に入り込む。\n\nだから運動不足だけを責めても、話は半分しか見えない。体力がないと思っていた体は、本来の力を出す前に、煙の処理をさせられているのかもしれない。\n\n禁煙したからといって、急に走れるようになるわけではない。\n\nけれど、煙を入れない時間が続けば、呼吸と血液の条件は少しずつ変わっていく。昨日より長く歩けた。階段の途中で止まらなかった。坂道の上で、前ほど胸が苦しくない。そういう変化は派手ではないが、体が余計な負担から離れ始めた合図になる。\n\n運動を始める前に、まず煙を減らす。\n\nそれだけでも、体にとっては立派な準備になる。\n\n参考にした海外リファレンス：CDC “Benefits of Quitting Smoking”",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-08-31T00:00:00Z",
+      "tags": [
+        "運動",
+        "タバコ",
+        "運動不足",
+        "禁煙",
+        "煙草",
+        "血液",
+        "酸素",
+        "禁煙外来"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Where exactly does tobacco get in the way of your fitness?",
+          "summary": "The body you thought had no stamina may be processing smoke before it gets to use its real strength.",
+          "body": "People who feel unfit tend to underestimate their own bodies.\n\nA short run to the station and you're out of breath. Conversation breaks up on a hill. You go to the gym and your chest feels heavy in the first few minutes. At times like that, people think: I'm out of shape.\n\nThat isn't wrong.\n\nBut if you smoke, the smoke is mixed into it too.\n\nThe CDC explains that quitting can improve respiratory symptoms and slow the decline of lung function. It also notes that quitting lowers the carbon monoxide in your blood. The carbon monoxide in tobacco smoke interferes with the blood's ability to carry oxygen. In other words, smoking adds an extra burden to the job of delivering oxygen during exercise.\n\n\"Fitness\" sounds like a story about muscle.\n\nIn practice, breathing, the heart, the vessels and the blood are all working together. When you climb stairs, it isn't only your legs putting in effort. The lungs take in air, the heart pumps, the blood carries oxygen, and the muscles use it.\n\nTobacco works its way into several points along that chain.\n\nSo blaming a lack of exercise alone only tells half the story. The body you thought had no stamina may be made to process smoke before it gets to use its real strength.\n\nQuitting doesn't suddenly make you able to run.\n\nBut as time without smoke adds up, the conditions for your breathing and your blood change bit by bit. You walked further than yesterday. You didn't stop halfway up the stairs. At the top of the hill, your chest isn't as tight as it used to be. Those changes aren't showy, but they're a sign that the body is moving away from an unnecessary load.\n\nBefore you start exercising, reduce the smoke.\n\nThat alone is a respectable warm-up as far as your body is concerned.\n\nOverseas reference: CDC \"Benefits of Quitting Smoking\"."
+        },
+        "es": {
+          "title": "¿Dónde estorba exactamente el tabaco a tu forma física?",
+          "summary": "El cuerpo que creías sin resistencia quizá esté procesando humo antes de poder usar su fuerza real.",
+          "body": "Quien se siente poco en forma tiende a subestimar su propio cuerpo.\n\nUna carrerita hasta la estación y te falta el aire. La conversación se corta en una cuesta. Vas al gimnasio y el pecho pesa en los primeros minutos. En esos momentos uno piensa: estoy desentrenado.\n\nNo es falso.\n\nPero si fumas, el humo también está mezclado ahí.\n\nLos CDC explican que dejar de fumar puede mejorar los síntomas respiratorios y frenar el deterioro de la función pulmonar. También señalan que dejarlo reduce el monóxido de carbono en sangre. El monóxido de carbono del humo estorba la capacidad de la sangre para transportar oxígeno. Es decir, fumar añade una carga extra al trabajo de llevar oxígeno durante el ejercicio.\n\n\"Forma física\" suena a músculo.\n\nEn la práctica, la respiración, el corazón, los vasos y la sangre trabajan juntos. Al subir escaleras no solo se esfuerzan las piernas. Los pulmones toman aire, el corazón bombea, la sangre lleva oxígeno y los músculos lo usan.\n\nEl tabaco se cuela en varios puntos de esa cadena.\n\nAsí que culpar solo al sedentarismo cuenta media historia. El cuerpo que creías sin resistencia quizá esté obligado a procesar humo antes de poder usar su fuerza real.\n\nDejar de fumar no te hace correr de repente.\n\nPero, a medida que se acumula el tiempo sin humo, las condiciones de tu respiración y tu sangre van cambiando. Caminaste más que ayer. No paraste a mitad de la escalera. Arriba de la cuesta, el pecho no aprieta como antes. Son cambios discretos, pero señalan que el cuerpo se aleja de una carga innecesaria.\n\nAntes de empezar a hacer ejercicio, reduce el humo.\n\nPara tu cuerpo, eso ya es un calentamiento respetable.\n\nReferencia internacional: CDC \"Benefits of Quitting Smoking\"."
+        },
+        "ko": {
+          "title": "담배는 운동 능력을 어디에서 방해하고 있는가",
+          "summary": "체력이 없다고 여겼던 몸은, 본래의 힘을 쓰기 전에 연기를 처리하고 있는지도 모릅니다.",
+          "body": "운동이 서툰 사람은 자기 체력을 낮게 어림잡기 쉽다.\n\n역까지 조금 뛰었을 뿐인데 숨이 찬다. 언덕길에서 대화가 끊긴다. 헬스장에 가도 처음 몇 분 만에 가슴속이 무거워진다. 그럴 때 사람은 \"운동 부족이니까\"라고 생각한다.\n\n틀린 말은 아니다.\n\n다만 담배를 피우고 있다면, 거기에는 연기의 영향도 섞여 있다.\n\nCDC는 금연으로 호흡기 증상이 개선되고 폐 기능 저하를 늦출 수 있다고 설명한다. 또한 금연은 혈액 속 일산화탄소를 낮추는 것으로도 이어진다. 담배 연기에 든 일산화탄소는 혈액이 산소를 나르는 일을 방해한다. 즉 흡연은 운동 중의 \"산소를 나르는 일\"에 쓸데없는 부담을 더한다.\n\n운동 능력이라고 하면 근육의 이야기처럼 들린다.\n\n하지만 실제로는 호흡, 심장, 혈관, 혈액이 함께 일하고 있다. 계단을 오를 때 다리만 애쓰는 것이 아니다. 폐가 공기를 들이고, 심장이 피를 보내고, 혈액이 산소를 나르고, 근육이 그것을 쓴다.\n\n담배는 그 흐름의 여러 곳에 끼어든다.\n\n그래서 운동 부족만 탓해서는 이야기의 절반밖에 보이지 않는다. 체력이 없다고 여겼던 몸은, 본래의 힘을 내기 전에 연기의 처리를 떠맡고 있는지도 모른다.\n\n금연했다고 갑자기 달릴 수 있게 되지는 않는다.\n\n하지만 연기를 들이지 않는 시간이 이어지면 호흡과 혈액의 조건은 조금씩 달라진다. 어제보다 오래 걸었다. 계단 중간에서 멈추지 않았다. 언덕 위에서 예전만큼 가슴이 답답하지 않다. 그런 변화는 화려하지 않지만, 몸이 쓸데없는 부담에서 멀어지기 시작했다는 신호가 된다.\n\n운동을 시작하기 전에, 먼저 연기를 줄인다.\n\n그것만으로도 몸에게는 훌륭한 준비가 된다.\n\n참고한 해외 자료: CDC \"Benefits of Quitting Smoking\"."
+        }
+      }
+    },
+    {
+      "id": "nbdd88a9038b3",
+      "title": "がんのリスクは、禁煙したその日から下がり始める",
+      "summary": "今日吸わなかった一日は、リスクを増やす方向に一歩進まなかった日です。",
+      "category": "健康",
+      "emoji": "🎗️",
+      "imageURL": null,
+      "body": "がんという言葉は、遠くに置かれやすい。\n\n今すぐ痛いわけではない。今日吸った一本で、明日診断されるわけではない。だから喫煙とがんの関係は、頭では分かっていても、生活の中ではぼやけやすい。\n\nけれど、世界の医療機関はこの関係をはっきり示している。\n\nWHOは、たばこ使用が20種類以上のがんの主要なリスク因子だと説明している。CDCも、禁煙は肺がんを含む複数のがんのリスクを下げると示している。American Cancer Societyは、禁煙後の時間経過とともに、肺がんや口、喉、食道、膀胱などのがんリスクが下がっていくことを紹介している。\n\nがんの怖さは、すぐに見えないところにある。\n\n咳が出る。疲れやすい。声がかすれる。そうした変化があっても、人は忙しさや年齢のせいにできる。たばこは、将来のリスクを今日の快感で見えにくくする。一本吸った時に、がんのリスクが目の前に数字で表示されるわけではない。\n\nだからこそ、禁煙もまた見えにくい。\n\n今日吸わなかったからといって、体の奥でリスクが下がる音はしない。スマートフォンに通知も来ない。誰かが拍手してくれるわけでもない。\n\nそれでも、吸わなかった時間は体に残る。\n\n長く吸っていた人ほど、「今さらやめても遅い」と思うことがある。\n\nしかしWHOは、禁煙による健康上の利益は年齢や喫煙歴に関係なくあると説明している。もちろん、早くやめるほど利益は大きい。だが、遅く始めた禁煙にも意味はある。\n\nたばこを吸わなかった一日は、がんへの不安をすべて消す日ではない。\n\nただ、リスクを増やす方向に一歩進まなかった日だ。\n\nその一日は、静かだが、確かに体の側にある。\n\n参考にした海外リファレンス：WHO “Tobacco”、CDC “Benefits of Quitting Smoking”、American Cancer Society “Health Benefits of Quitting Smoking Over Time”、WHO “Health benefits of smoking cessation”。",
+      "readingMinutes": 2,
+      "isPremium": true,
+      "publishedAt": "2026-08-29T00:00:00Z",
+      "tags": [
+        "リスク",
+        "タバコ",
+        "禁煙",
+        "煙草",
+        "禁煙外来"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Cancer risk starts falling the day you quit",
+          "summary": "A day you didn't smoke is a day you didn't take one more step toward raising the risk.",
+          "body": "The word cancer gets filed somewhere far away.\n\nIt doesn't hurt today. The cigarette you smoke now doesn't get you a diagnosis tomorrow. So the link between smoking and cancer stays blurry in daily life, even when you know it in your head.\n\nThe world's health bodies state the link plainly.\n\nThe WHO describes tobacco use as a leading risk factor for more than twenty kinds of cancer. The CDC shows that quitting lowers the risk of several cancers, including lung cancer. The American Cancer Society describes how the risk of cancers of the lung, mouth, throat, oesophagus and bladder falls as time passes after quitting.\n\nWhat makes cancer frightening is that it isn't visible early.\n\nA cough. Tiring easily. A hoarse voice. Even when those changes come, a person can put them down to a busy stretch or to age. Tobacco hides a future risk behind today's small pleasure. No number appears in front of you when you light one.\n\nWhich is exactly why quitting is hard to see too.\n\nNot smoking today makes no sound inside your body as the risk comes down. No notification arrives on your phone. Nobody applauds.\n\nEven so, the time you didn't smoke stays with the body.\n\nThe longer someone has smoked, the more they think it's too late to bother.\n\nBut the WHO explains that the health benefits of quitting apply regardless of age or smoking history. Quitting earlier brings more benefit, of course. But quitting late still means something.\n\nA day without tobacco isn't a day that erases your worry about cancer.\n\nIt's a day you didn't take one more step in the direction of raising the risk.\n\nThat day is quiet, but it's firmly on your body's side.\n\nOverseas references: WHO \"Tobacco\", CDC \"Benefits of Quitting Smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\", WHO \"Health benefits of smoking cessation\"."
+        },
+        "es": {
+          "title": "El riesgo de cáncer empieza a bajar el mismo día que lo dejas",
+          "summary": "Un día sin fumar es un día en el que no diste un paso más hacia el aumento del riesgo.",
+          "body": "La palabra cáncer se archiva en algún lugar lejano.\n\nHoy no duele. El cigarrillo de ahora no te trae un diagnóstico mañana. Por eso la relación entre fumar y el cáncer se difumina en la vida diaria, aunque la conozcas de cabeza.\n\nLos organismos sanitarios del mundo la exponen con claridad.\n\nLa OMS describe el consumo de tabaco como un factor de riesgo principal de más de veinte tipos de cáncer. Los CDC muestran que dejarlo reduce el riesgo de varios cánceres, incluido el de pulmón. La American Cancer Society describe cómo el riesgo de cánceres de pulmón, boca, garganta, esófago y vejiga desciende con el paso del tiempo tras dejarlo.\n\nLo que da miedo del cáncer es que no se ve al principio.\n\nTos. Cansarte con facilidad. La voz ronca. Aunque lleguen esos cambios, uno puede atribuirlos al trabajo o a la edad. El tabaco esconde un riesgo futuro detrás del pequeño placer de hoy. Cuando enciendes uno, no aparece ningún número delante de ti.\n\nPor eso mismo, dejarlo también cuesta verlo.\n\nNo fumar hoy no hace ningún ruido dentro del cuerpo mientras el riesgo baja. No llega ninguna notificación al móvil. Nadie aplaude.\n\nAun así, el tiempo en el que no fumaste se queda en el cuerpo.\n\nCuanto más tiempo lleva alguien fumando, más piensa que ya es tarde para molestarse.\n\nPero la OMS explica que los beneficios de dejarlo existen con independencia de la edad y del historial de consumo. Cuanto antes se deja, mayor es el beneficio, claro. Pero dejarlo tarde también significa algo.\n\nUn día sin tabaco no es un día que borre tu miedo al cáncer.\n\nEs un día en el que no diste un paso más en la dirección de aumentar el riesgo.\n\nEse día es silencioso, pero está firmemente del lado de tu cuerpo.\n\nReferencias internacionales: OMS \"Tobacco\", CDC \"Benefits of Quitting Smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\", OMS \"Health benefits of smoking cessation\"."
+        },
+        "ko": {
+          "title": "암 위험은, 금연한 그날부터 내려가기 시작한다",
+          "summary": "오늘 피우지 않은 하루는, 위험을 높이는 쪽으로 한 걸음 더 나아가지 않은 날입니다.",
+          "body": "암이라는 말은 멀리 놓이기 쉽다.\n\n지금 당장 아픈 것은 아니다. 오늘 피운 한 대로 내일 진단을 받는 것도 아니다. 그래서 흡연과 암의 관계는 머리로는 알아도 생활 속에서는 흐려지기 쉽다.\n\n하지만 세계의 의료기관은 이 관계를 분명히 밝히고 있다.\n\nWHO는 담배 사용이 20종이 넘는 암의 주요 위험 요인이라고 설명한다. CDC도 금연이 폐암을 포함한 여러 암의 위험을 낮춘다고 밝힌다. American Cancer Society는 금연 후 시간이 지나면서 폐, 입, 목, 식도, 방광 등의 암 위험이 내려간다고 소개한다.\n\n암의 무서움은 금방 보이지 않는 데 있다.\n\n기침이 난다. 쉽게 피곤하다. 목소리가 쉰다. 그런 변화가 있어도 사람은 바쁨이나 나이 탓으로 돌릴 수 있다. 담배는 미래의 위험을 오늘의 쾌감으로 가린다. 한 대 피울 때 눈앞에 숫자가 표시되지는 않는다.\n\n그렇기에 금연 또한 보이지 않는다.\n\n오늘 피우지 않았다고 해서 몸속에서 위험이 내려가는 소리가 나지는 않는다. 스마트폰에 알림도 오지 않는다. 누가 박수를 쳐주지도 않는다.\n\n그래도 피우지 않은 시간은 몸에 남는다.\n\n오래 피운 사람일수록 \"이제 와서 끊어도 늦었다\"고 생각한다.\n\n하지만 WHO는 금연에 따른 건강상의 이익이 나이나 흡연력과 관계없이 있다고 설명한다. 물론 빨리 끊을수록 이익은 크다. 그래도 늦게 시작한 금연에도 의미는 있다.\n\n담배를 피우지 않은 하루는 암에 대한 불안을 모두 없애는 날이 아니다.\n\n다만 위험을 높이는 쪽으로 한 걸음 더 나아가지 않은 날이다.\n\n그 하루는 조용하지만, 분명히 몸의 편에 있다.\n\n참고한 해외 자료: WHO \"Tobacco\", CDC \"Benefits of Quitting Smoking\", American Cancer Society \"Health Benefits of Quitting Smoking Over Time\", WHO \"Health benefits of smoking cessation\"."
+        }
+      }
+    },
     {
       "id": "ne0f2a998739f",
       "title": "妊娠・子育てとたばこを、きれいごと抜きで考える",
